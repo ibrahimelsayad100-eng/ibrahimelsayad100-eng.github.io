@@ -500,8 +500,7 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
    {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Locked off at the river wall, the city across the water. Model turns to show the back.",ar:"كاميرا ثابتة عند سور النيل، المدينة على البر التاني. والموديل بيلف يوري ضهره."}},
   ]},
  {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot close.",ar:"قطع غيار وإكسسوارات، من قريب."},items:[
-   {f:"media/work-03.webp",w:512,h:640,c:{en:"Product cut out on a dark ground, headline stacked above it. Green running through the type.",ar:"تصميم إعلاني: المنتج مقطوع على خلفية غامقة والكلام فوقه. الأخضر رابط بين الاتنين."}},
-   {f:"media/work-05.webp",w:480,h:640,c:{en:"Soft box overhead, white sweep below. The case edge is the only hard line.",ar:"سوفت بوكس من فوق وأرضية بيضا. حرف العلبة هو الخط القاسي الوحيد."}},
+   {f:"media/work-05.webp",w:480,h:640,k:1,c:{en:"Soft box overhead, white sweep below. The case edge is the only hard line.",ar:"سوفت بوكس من فوق وأرضية بيضا. حرف العلبة هو الخط القاسي الوحيد."}},
   ]},
  {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Product images made for a store page.",ar:"صور منتجات معمولة لصفحة متجر."},items:[
    {f:"media/work-06.webp",w:480,h:640,c:{en:"Right up on the wrist, the strap running out of the bottom of frame. Dial the only sharp thing.",ar:"قريب جدا من الرسغ، والسوار بيخرج من تحت الكادر. الوش هو الحاجة الحادة الوحيدة."}},
@@ -578,7 +577,7 @@ function wireVids(root){
     var v=e.target.tagName==="VIDEO"?e.target:e.target.querySelector("video");
     if(!v)return;
     if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}
-    else{v.pause()}
+    else{v.pause();try{if(v.currentTime>0.1)v.currentTime=0}catch(e){}}
   })},{threshold:.35});
   vids.forEach(function(v){io.observe(v)});
 }
