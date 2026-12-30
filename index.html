@@ -577,7 +577,7 @@ function wireVids(root){
     var v=e.target.tagName==="VIDEO"?e.target:e.target.querySelector("video");
     if(!v)return;
     if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}
-    else{v.pause();try{if(v.currentTime>0.1)v.currentTime=0}catch(e){}}
+    else{v.pause();try{if(v.currentTime>0.1)v.load()}catch(e){}}
   })},{threshold:.35});
   vids.forEach(function(v){io.observe(v)});
 }
