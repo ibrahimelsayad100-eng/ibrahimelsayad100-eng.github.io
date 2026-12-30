@@ -34,8 +34,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .band span{padding:0 22px}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.band div{animation:none}.band{overflow-x:auto}}
-section{padding:26px 0}
-h2{font-size:clamp(2.2rem,8vw,4.4rem);margin-bottom:12px}
+section{padding:44px 0}
+h2{font-size:clamp(2.2rem,8vw,4.4rem);margin-bottom:18px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--line)}
 .row:last-child{border-bottom:1px solid var(--line)}
 .row h3{font-family:'Anton','Cairo',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,5vw,2.5rem);line-height:1.05}
@@ -95,7 +95,7 @@ html[lang=ar] .card h3,html[lang=ar] .more{font-family:'Cairo',sans-serif;font-w
 .bcol li:before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:14px;height:4px;background:var(--sun)}
 .brand .btn{margin-top:28px;background:#0A0C24;color:#fff}
 html[lang=ar] .bcol h3{font-family:'Cairo',sans-serif;font-weight:800;text-transform:none}
-.lead2{max-width:50ch;font-size:1.15rem;font-weight:600;margin:-6px 0 14px;color:var(--mute)}
+.lead2{max-width:50ch;font-size:1.15rem;font-weight:600;margin:-6px 0 20px;color:var(--mute)}
 .steps{display:grid;gap:8px 24px;grid-template-columns:1fr}
 @media(min-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr)}}
@@ -142,16 +142,16 @@ html[lang=ar] .igh,html[lang=ar] .igtile b{font-family:'Cairo',sans-serif;font-w
 @media(min-width:820px){.pic{max-width:290px}}
 .nw{white-space:nowrap}
 
-.cat{margin-top:18px}
+.cat{margin-top:26px}
 .cat h3{font-family:'Anton','Cairo',sans-serif;font-weight:400;text-transform:uppercase;font-size:1.45rem;line-height:1;margin:0 0 4px}
 html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transform:none;font-size:1.3rem}
-.cat p{color:var(--mute);font-size:.95rem;font-weight:600;margin:0 0 8px;max-width:52ch}
+.cat p{color:var(--mute);font-size:.95rem;font-weight:600;margin:0 0 12px;max-width:52ch}
 .cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(min-width:760px){.cgrid{grid-template-columns:repeat(4,1fr);gap:12px}.cgrid.n3{grid-template-columns:repeat(3,1fr)}.cgrid.n2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:760px){.cgrid{grid-template-columns:repeat(3,1fr);gap:14px}}
 .cgrid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--ink);aspect-ratio:4/5;min-height:100%;max-width:100%}
 .cgrid img{width:100%;height:100%;object-fit:cover;display:block}
 .cgrid figcaption{position:absolute;inset-inline:0;bottom:0;padding:10px 12px;color:#fff;font-size:.8rem;font-weight:700;line-height:1.25;background:linear-gradient(transparent,rgba(10,12,36,.92))}
-@media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}.cgrid figure.solo.keep:not(.v),.cgrid.odd figure.keep:last-child:not(.v){aspect-ratio:4/5}}
+@media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}}
 .cgrid figure.v{background:#000}
 .cgrid figure.v916{aspect-ratio:9/16}
 .cgrid figure.v11{aspect-ratio:1/1}
@@ -495,17 +495,15 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
  {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns and lookbooks for clothing labels.",ar:"حملات وكتالوجات لبراندات ملابس."},items:[
    {f:"media/work-01.webp",w:480,h:640,c:{en:"Hard light from above, the figure black on a white floor. The cap is the only colour in it.",ar:"نور قوي من فوق، الأسود على أرضية بيضا. الكاب هو اللون الوحيد."}},
    {f:"media/work-02.webp",w:480,h:640,c:{en:"Straight on against the wall, one light so the shadow climbs behind him. Cut at the shin.",ar:"قدام على الحيطة، نور واحد والظل طالع وراه. والكادر قاطع عند الرجل."}},
-   {f:"media/work-28.webp",w:512,h:640,c:{en:"Full length on the paving, the sun low on his right and the shadow thrown long across the stones. The column holds the middle of the frame.",ar:"كادر كامل على البلاط، والشمس واطية على يمينه وظله طويل على الحجر. والعمود ماسك نص الكادر."}},
-   {f:"media/work-31.webp",w:512,h:640,c:{en:"Noon light from above, the gate reading as flat black and the shadow sitting under his feet. The steps fill the bottom of the frame.",ar:"شمس الضهر فوق بالظبط، والباب أسود فلات وظله تحت رجليه، والسلم مالي تحت الكادر."}},
-   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Locked off at the river wall, the city across the water. Model turns to show the back.",ar:"كاميرا ثابتة عند سور النيل، المدينة على البر التاني. والموديل بيلف يوري ضهره."}},
+   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Locked off at the river wall, the city across the water. Model turns to show the back.",ar:"كاميرا ثابتة عند سور النيل، المدينة على البر التاني. والموديل بيلف يوري ضهره."}}
   ]},
  {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot close.",ar:"قطع غيار وإكسسوارات، من قريب."},items:[
-   {f:"media/work-05.webp",w:480,h:640,k:1,c:{en:"Soft box overhead, white sweep below. The case edge is the only hard line.",ar:"سوفت بوكس من فوق وأرضية بيضا. حرف العلبة هو الخط القاسي الوحيد."}},
+   {f:"media/work-03.webp",w:512,h:640,c:{en:"Product cut out on a dark ground, headline stacked above it. Green running through the type.",ar:"تصميم إعلاني: المنتج مقطوع على خلفية غامقة والكلام فوقه. الأخضر رابط بين الاتنين."}},
+   {f:"media/work-05.webp",w:480,h:640,c:{en:"Soft box overhead, white sweep below. The case edge is the only hard line.",ar:"سوفت بوكس من فوق وأرضية بيضا. حرف العلبة هو الخط القاسي الوحيد."}},
   ]},
  {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Product images made for a store page.",ar:"صور منتجات معمولة لصفحة متجر."},items:[
    {f:"media/work-06.webp",w:480,h:640,c:{en:"Right up on the wrist, the strap running out of the bottom of frame. Dial the only sharp thing.",ar:"قريب جدا من الرسغ، والسوار بيخرج من تحت الكادر. الوش هو الحاجة الحادة الوحيدة."}},
-   {f:"media/work-07.webp",w:522,h:640,c:{en:"Overhead on bare concrete, one low soft light for long fold shadows.",ar:"متصوّر من فوق على خرسانة، ونور ناعم واطي عشان ظل الطيّة يطول."}},
-   {f:"media/work-29.webp",w:512,h:640,k:1,c:{en:"Black ground, one hard light above the hat, the print the brightest thing in frame. The red label sits at the bottom left.",ar:"أرضية سودا ولمبة قوية فوق الكاب، والطبع ألمع حاجة في الكادر. والليبل الأحمر تحت شمال."}}
+   {f:"media/work-07.webp",w:522,h:640,c:{en:"Overhead on bare concrete, one low soft light for long fold shadows.",ar:"متصوّر من فوق على خرسانة، ونور ناعم واطي عشان ظل الطيّة يطول."}}
   ]},
  {id:"beauty",h:{en:"Perfume & cosmetics",ar:"عطور وتجميل"},p:{en:"Bottles, packaging and textures.",ar:"زجاجات وتغليف وملمس."},items:[
    {f:"media/work-08.webp",w:480,h:640,c:{en:"Light in from the right, the carved wood picking up texture. Products laid in the middle.",ar:"الضوء جاي من اليمين، والخشب المحفور بيلمع ملمسه. المنتجات في النص."}},
@@ -530,8 +528,7 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
  {id:"tourism",h:{en:"Tourism & heritage",ar:"السياحة والأماكن التاريخية"},p:{en:"The Citadel, and the mosque inside it.",ar:"القلعة، والجامع اللي جواها."},items:[
    {f:"media/work-25.webp",w:512,h:640,c:{en:"Eye level and wide, lamps filling the top half, crowd down in the third.",ar:"واسع من مستوى العين، النجف في النص الأعلى والناس في التلت التحتاني."}},
    {f:"media/work-26.webp",w:512,h:640,c:{en:"Vanishing point straight down the walk, the columns closing in.",ar:"منظور نقطة واحدة في الممر، والعمدان بتقفل على بعض."}},
-   {f:"media/work-27.webp",w:512,h:640,c:{en:"Kneeling at the courtyard floor, the dome against open sky, exposed for stone.",ar:"قاعد على أرض الحوش، القبة قدام سما فاضية، والتعريض على الحجر."}},
-   {f:"media/work-30.webp",w:512,h:640,c:{en:"Camera on the floor pointed up, the painted dome filling the top of the frame and the bulbs hanging close to the lens.",ar:"قبة مرسومة مالية نص الكادر العلوي، والكاميرا على الأرض بتبص لفوق واللمبات قريبة من العدسة."}}
+   {f:"media/work-27.webp",w:512,h:640,c:{en:"Kneeling at the courtyard floor, the dome against open sky, exposed for stone.",ar:"قاعد على أرض الحوش، القبة قدام سما فاضية، والتعريض على الحجر."}}
   ]},
  {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus, and plates going out.",ar:"مطابخ ومنيوهات وأطباق خارجة."},items:[
    {f:"media/work-10.webp",w:515,h:640,c:{en:"Close in on the cookies, light from above left so the sugar catches. Cropped in tight.",ar:"لازق في الكوكيز، والنور من فوق شمال عشان السكر يلمع. كادر مقصوص قوي."}},
@@ -589,12 +586,11 @@ function buildWork(t){
         var cls=it.r==="16:9"?"v169":(it.r==="1:1"?"v11":"v916");
         return '<figure class="v '+cls+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
       }
-      var wide=it.w>it.h?' class="wide"':(it.k?' class="keep"':'');
+      var wide=it.w>it.h?' class="wide"':'';
       return '<figure'+wide+'><img src="'+it.f+'" alt="'+it.c[lang].replace(/"/g,'')+'" width="'+it.w+'" height="'+it.h+'" loading="lazy" decoding="async"><figcaption>'+it.c[lang]+'</figcaption></figure>';
     }).join("");
     var odd=c.items.length%2===1?" odd":"";
-    var nn=c.items.length<=2?" n2":(c.items.length===3?" n3":"");
-    return '<div class="cat"><h3>'+c.h[lang]+'</h3><p>'+c.p[lang]+'</p><div class="cgrid'+nn+odd+'">'+figs+'</div></div>';
+    return '<div class="cat"><h3>'+c.h[lang]+'</h3><p>'+c.p[lang]+'</p><div class="cgrid'+odd+'">'+figs+'</div></div>';
   }).join("");
   wireVids(box);
   soloPass(box);
