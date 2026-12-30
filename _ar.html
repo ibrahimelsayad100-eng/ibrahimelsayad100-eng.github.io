@@ -161,7 +161,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid .play{position:absolute;top:9px;inset-inline-start:9px;width:26px;height:26px;border-radius:50%;background:rgba(10,12,36,.74);display:grid;place-items:center;pointer-events:none;transition:opacity .25s}
 .cgrid .play::after{content:"";width:0;height:0;border-inline-start:7px solid #fff;border-block:4.5px solid transparent;margin-inline-start:2px}
 .cgrid figure.playing .play{opacity:0}
-@media(max-width:759px){.cgrid figure.solo{grid-column:1/-1}.cgrid figure.solo:not(.v){aspect-ratio:16/10}.cgrid figure.solo.v916{aspect-ratio:9/16}.cgrid figure.solo.v11{aspect-ratio:1/1}}
+@media(max-width:759px){.cgrid figure.solo{grid-column:1/-1}.cgrid figure.solo:not(.v){aspect-ratio:16/10}.cgrid figure.solo.v{justify-self:center;width:calc(50% - 5px)}}
 .cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/10}
 @media(min-width:760px){.cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/9}}
 @media(min-width:760px){.cgrid figure.solo:not(.wide):not(.v169){grid-column:1/-1;justify-self:center;width:min(100%,420px)}}
