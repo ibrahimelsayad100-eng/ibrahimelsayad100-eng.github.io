@@ -110,7 +110,7 @@ html[lang=ar] .bcol h3{font-family:'Cairo',sans-serif;font-weight:800;text-trans
 .open{margin-top:10px;font-weight:800}
 .open:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#4DFF9A;margin-inline-end:8px}
 .cbar{display:none}
-@media(max-width:820px){.cbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:8px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);border-top:2px solid var(--sun)}body{padding-bottom:76px}.hero{padding:66px 0 18px}.nav{flex-wrap:nowrap;overflow-x:auto;gap:0 9px;padding-bottom:2px;scrollbar-width:none;-ms-overflow-style:none}.nav::-webkit-scrollbar{display:none}.nav a{flex:0 0 auto;font-size:.7rem}html[dir="rtl"] .hero h1{line-height:1.1}html[dir="rtl"] .hero .btn{padding:12px 16px;font-size:.92rem}html[dir="rtl"] .hero .acts{gap:8px;margin-top:14px}.hero h1{font-size:clamp(3rem,15vw,11rem)}.hero .tag{margin:10px 0 4px;font-size:clamp(1.1rem,3.4vw,1.8rem)}.hero .role{margin-bottom:6px}.hero .openT{margin-top:10px}}.cbar{transition:transform .3s ease}.cbar.hid{transform:translateY(140%)}
+@media(max-width:820px){.cbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:8px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);border-top:2px solid var(--sun)}body{padding-bottom:76px}.hero{padding:58px 0 18px}html[dir="rtl"] .hero h1{line-height:1.1}html[dir="rtl"] .hero .btn{padding:12px 16px;font-size:.92rem}html[dir="rtl"] .hero .acts{gap:8px;margin-top:14px}.hero h1{font-size:clamp(3rem,15vw,11rem)}.hero .tag{margin:10px 0 4px;font-size:clamp(1.1rem,3.4vw,1.8rem)}.hero .role{margin-bottom:6px}.hero .openT{margin-top:10px}}.cbar{transition:transform .3s ease}.cbar.hid{transform:translateY(140%)}
 .cbar a{flex:1;max-width:84px;height:46px;border-radius:14px;background:var(--sun);color:#0A0C24;display:flex;align-items:center;justify-content:center}
 button.btn{font:800 1rem inherit;font-family:inherit;cursor:pointer;border:0}
 button.btn.o{border:2px solid #fff}
@@ -161,7 +161,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid .play{position:absolute;top:9px;inset-inline-start:9px;width:26px;height:26px;border-radius:50%;background:rgba(10,12,36,.74);display:grid;place-items:center;pointer-events:none;transition:opacity .25s}
 .cgrid .play::after{content:"";width:0;height:0;border-inline-start:7px solid #fff;border-block:4.5px solid transparent;margin-inline-start:2px}
 .cgrid figure.playing .play{opacity:0}
-@media(max-width:759px){.cgrid figure.solo{grid-column:1/-1}.cgrid figure.solo:not(.v){aspect-ratio:16/10}.cgrid figure.solo.v{justify-self:center;width:calc(50% - 5px)}}
+@media(max-width:759px){.cgrid figure.solo{grid-column:1/-1}.cgrid figure.solo:not(.v){aspect-ratio:16/10}.cgrid figure.solo.v916{aspect-ratio:9/16}.cgrid figure.solo.v11{aspect-ratio:1/1}}
 .cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/10}
 @media(min-width:760px){.cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/9}}
 @media(min-width:760px){.cgrid figure.solo:not(.wide):not(.v169){grid-column:1/-1;justify-self:center;width:min(100%,420px)}}
@@ -214,7 +214,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
   <ul class="stats">
     <li><b><bdi dir="ltr">9+</bdi></b><span data-k="st1"></span></li>
     <li><b><bdi dir="ltr">20+</bdi></b><span data-k="st2"></span></li>
-    
+    <li><b><bdi dir="ltr">15+</bdi></b><span data-k="st3"></span></li>
     <li><b data-k="cairo"></b><span data-k="egypt"></span></li>
   </ul>
 </div></header>
@@ -317,7 +317,10 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
   </ul>
 </div></section>
 
-
+<section><div class="w">
+  <h2 class="disp" data-k="brandsH"></h2>
+  <ul class="brands"><li>Gap</li><li>DeFacto</li><li>Dollaby Egypt</li><li>Cairo Fashion Store</li><li>Bulgarian Rose</li><li>Skin Paradise</li><li>NUT Botanicals</li><li>Vatrina</li><li>Capital One Holding</li><li>Odin – The Pool House</li><li>Reload Production House</li><li>Moez Mall</li><li>Polish</li><li>Memo</li><li>Joe</li><li>Dash</li><li>CFS</li><li>Serr Madghout</li><li>Rebel Store</li><li>Esteraad we Gdeed</li><li>Strxn</li><li>Coya</li><li>BA Fashion</li></ul>
+</div></section>
 
 <section class="exp" id="exp"><div class="w">
   <h2 class="disp" data-k="expH"></h2>
@@ -336,7 +339,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 </div></footer>
 
 <script>
-var D={en:{workH:"Selected work",vidH:"Video",vidP:"Reels and clips, portrait and landscape.",workP:"Selected personal work. Shot, edited and published by me.",wk1:"",wk2:"",wk3:"",wk4:"Studio fashion portrait for a menswear lookbook.",wk5:"",wk6:"Pinstriped shirt flat lay for an e-commerce drop.",wk7:"Washed tee detail for a streetwear label.",wk8:"Bucket hat product shot for a streetwear page.",wk9:"Spark plug set shot for an auto parts store.",
+var D={en:{workH:"Selected work",vidH:"Video",vidP:"Reels and clips, portrait and landscape.",workP:"Photo and video from client accounts. I shot, edited and published everything here.",wk1:"Chery air filter ad for an auto parts store.",wk2:"Streetwear campaign shoot for a Cairo brand.",wk3:"Fragrance still life for a beauty brand.",wk4:"Studio fashion portrait for a menswear lookbook.",wk5:"Swatch watch macro for a product drop.",wk6:"Pinstriped shirt flat lay for an e-commerce drop.",wk7:"Washed tee detail for a streetwear label.",wk8:"Bucket hat product shot for a streetwear page.",wk9:"Spark plug set shot for an auto parts store.",
 role:"Content Creator & <span class=nw>Social Media</span> Specialist",name:"Ibrahim<br>El Sayad",
 tag:"From idea to results: I plan it, create it and deliver it.",
 sub:"Product photography, Reels and video, branding, Shopify stores, marketing and AI-powered content that make your brand stand out.",
@@ -363,9 +366,9 @@ h3t:"No heavy costs, no full equipment",h3d:"A project doesn’t need a big budg
 h4t:"Fast, serious delivery",h4d:"I deliver the tasks required of me as soon as possible, and I execute every one of them seriously.",
 n6:"Instagram",openTxt:"Open to job opportunities and collaborations",
 leadH:"More than a photographer",leadP:"A content leader for the whole project: director, executor and creative visionary.",
-lead:["Director and executor: I direct the work and deliver it.","A creative visionary: vision and direction for every project.","Script writing for content and videos.","A strategy for every project, and execution of marketing plans.","A clear brief before any work is executed.","Visualizing a project by reading the speaker’s ideas.","Original ideas, plus modern and trend ideas executed with refined taste for fast results.","Building a content studio inside companies.","Restoring a brand’s prestige.","Building a real following and keeping it, with continuous work.","A healthy, professional work environment and real teamwork.","A dedicated portfolio for every project."],
+lead:["Director and executor: I direct the work and deliver it.","A creative visionary: vision and direction for every project.","Script writing for content and videos.","A strategy for every project, and execution of marketing plans.","A clear brief before any work is executed.","Visualizing a project by reading the speaker’s ideas.","Original ideas, plus modern and trend ideas executed with refined taste for fast results.","Building a content studio inside companies.","Restoring a brand’s prestige.","Building a strong client base and keeping it, with continuous cooperation.","A healthy, professional work environment and real teamwork.","A dedicated project portfolio for every client."],
 fashH:"Fashion & Clothing",fashP:"Fashion and clothing is the biggest specialty I have worked in.",
-fash:["Shot menswear and women’s modest (hijab) fashion.","Indoor and outdoor shoots, with the right equipment for each shot and care for it.","I can build a full line: the best fabrics, latest models, cuts and colors for each season of the year.","Strong background in annual and seasonal collections and offers.","Covers, designs added on photos, templates and posters."],
+fash:["Shot global fashion brands: menswear and women’s modest (hijab) fashion.","Indoor and outdoor shoots, with the right equipment for each shot and care for it.","I can build the line for any brand: the best fabrics, latest models, cuts and colors for each season of the year.","Strong background in annual and seasonal collections and offers.","Covers, designs added on photos, templates and posters."],
 growH:"Growth & Ads",
 grow:["Publishing content the right way, with a time schedule for appearing on social media.","Increasing engagement on content.","Increasing reach and followers, fast and effectively.","Turning any visitor into a buyer.","Meta, TikTok and Snapchat ad campaigns, especially for fashion and clothing.","A social media strategy for every project."],
 igH:"My work on Instagram",igP:"Photos, Reels and reposts of my latest work, updated all the time.",
@@ -382,14 +385,14 @@ s3t:"Marketing & Meta Ads",s3d:"Social media strategy, content planning and ad c
 s4t:"AI Images & Video",s4d:"AI tools for image generation and video editing, to produce content faster.",
 quote:"Every piece of content is built to perform, not just look good.",
 p1:"I started behind the camera as a fashion and product photographer. That visual background shapes how I plan strategy, direct shoots and build online stores.",
-p2:"My work spans fashion, beauty, food, retail and e-commerce: social media and online stores built to drive engagement and sales.",
+p2:"I work with fashion, beauty, food, retail and e-commerce brands that care about quality and want their social media and online store to drive engagement and sales.",
 b1:"Product photography: auto parts, cosmetics, perfumes and every product type",b2:"Shopify stores and professional websites",b3:"Social media strategy and Meta Ads campaigns",b4:"AI image generation and video editing",b5:"Brand identity, mood boards and creative direction",b6:"Photoshop and Lightroom editing",
 brandsH:"Brands I’ve worked with",expH:"Experience",earlier:"Earlier work, 2012 – 2020",
 edu:"Bachelor’s in Media and Communication Arts, Journalism and Public Relations department, October 6 University.<br>Diploma in Graphic Design (Photoshop & Illustrator), Russian Cultural Center.<br>English Language Diploma, AMIDEAST.<br>Member, General Syndicate of Press and Media, Electronic Media Committee (Dec 2024 – Present).<br>Languages: Arabic (native), English (professional working proficiency).",
 ctaH:"Let’s work together",ctaP:"Open to job offers and new projects. Reach me in one tap.",
 present:"Present",label:"عربي",title:"Ibrahim El Sayad — Content Creator & Social Media Specialist",
 band:["Strategy","Fast delivery","Branding","Auto parts","Cosmetics","Perfumes","Food menus","Cafés","Stores","Apartments","Reels","Shopify","Meta Ads","AI content"]},
-ar:{workH:"أعمال مختارة",vidH:"فيديو",vidP:"ريلز ومقاطع، بالطول والعرض.",workP:"أعمال شخصية مختارة. صورتها ومونتاجها ونشرها مني.",wk1:"إعلان فلتر هواء شيري لمتجر قطع غيار سيارات.",wk2:"",wk3:"",wk4:"بورتريه أزياء في الاستوديو لكتالوج ملابس رجالي.",wk5:"",wk6:"قميص مقلم مسطح لطرح تجارة إلكترونية.",wk7:"تفصيلة تيشيرت مغسول لعلامة ستريت وير.",wk8:"تصوير قبعة بكت لصفحة ستريت وير.",wk9:"طقم بوجيهات لمتجر قطع غيار سيارات.",
+ar:{workH:"أعمال مختارة",vidH:"فيديو",vidP:"ريلز ومقاطع، بالطول والعرض.",workP:"صور وفيديو من صفحات العملاء. كل ما هنا صورته ومونتاجه ونشرته.",wk1:"إعلان فلتر هواء شيري لمتجر قطع غيار سيارات.",wk2:"حملة تصوير ستريت وير لبراند في القاهرة.",wk3:"تصوير ساكن لعطر لبراند تجميل.",wk4:"بورتريه أزياء في الاستوديو لكتالوج ملابس رجالي.",wk5:"ماكرو لساعة Swatch لطرح منتج.",wk6:"قميص مقلم مسطح لطرح تجارة إلكترونية.",wk7:"تفصيلة تيشيرت مغسول لعلامة ستريت وير.",wk8:"تصوير قبعة بكت لصفحة ستريت وير.",wk9:"طقم بوجيهات لمتجر قطع غيار سيارات.",
 role:"صانع محتوى وأخصائي <span class=nw>سوشيال ميديا</span>",name:"إبراهيم<br>الصياد",
 tag:"من الفكرة إلى النتيجة: أخطط وأصنع وأسلّم.",
 sub:"تصوير منتجات وريلز وفيديو، وتصميم براند، ومتاجر شوبيفاي، وتسويق، ومحتوى بالذكاء الاصطناعي يجعل علامتك التجارية تتميز.",
@@ -416,9 +419,9 @@ h3t:"بدون تكاليف كبيرة أو معدات كاملة",h3d:"المش�
 h4t:"تسليم سريع وتنفيذ بجدية",h4d:"أسلّم المهام المطلوبة مني في أسرع وقت، وأنفذ كل مهمة بجدية.",
 n6:"إنستجرام",openTxt:"متاح لفرص العمل والتعاون",
 leadH:"أكثر من مصور",leadP:"قائد محتوى للمشروع بالكامل: مخرج ومنفذ وصاحب رؤية.",
-lead:["مخرج ومنفذ: أُخرج العمل وأسلّمه جاهزًا.","صاحب رؤية: رؤية وتوجيه لكل مشروع.","كتابة السكربت للمحتوى والفيديوهات.","استراتيجية لكل مشروع وتنفيذ الخطط التسويقية.","بريف واضح قبل تنفيذ أي عمل.","تصور المشروع من خلال قراءة أفكار المتحدث.","أفكار خاصة، وتنفيذ أفكار الترند والحديثة بذوق راقٍ لنتائج سريعة.","بناء استوديو محتوى داخل الشركات.","استعادة هيبة البراند.","بناء جمهور حقيقي والحفاظ عليه بعمل مستمر.","بيئة عمل جيدة وروح فريق حقيقية.","محفظة مشاريع خاصة لكل مشروع."],
+lead:["مخرج ومنفذ: أُخرج العمل وأسلّمه جاهزًا.","صاحب رؤية: رؤية وتوجيه لكل مشروع.","كتابة السكربت للمحتوى والفيديوهات.","استراتيجية لكل مشروع وتنفيذ الخطط التسويقية.","بريف واضح قبل تنفيذ أي عمل.","تصور المشروع من خلال قراءة أفكار المتحدث.","أفكار خاصة، وتنفيذ أفكار الترند والحديثة بذوق راقٍ لنتائج سريعة.","بناء استوديو محتوى داخل الشركات.","استعادة هيبة البراند.","بناء قاعدة عملاء قوية والحفاظ عليها بتعاون دائم.","بيئة عمل جيدة وروح فريق حقيقية.","محفظة مشاريع خاصة لكل عميل."],
 fashH:"الأزياء والملابس",fashP:"الأزياء والملابس هي أكبر تخصص اشتغلت فيه.",
-fash:["صوّرت أزياء رجالي وحريمي للمحجبات.","تصوير إندور وأوتدور بالمعدات المناسبة لكل شوت، مع الحفاظ عليها.","أستطيع بناء خط إنتاج كامل: اختيار أجود الأقمشة وأحدث الموديلات والقصات والألوان لكل موسم خلال السنة.","خلفية كبيرة في العروض السنوية والموسمية.","أغلفة وتصاميم على الصور وقوالب وبوسترات."],
+fash:["صوّرت براندات عالمية في مجال الأزياء: رجالي وحريمي للمحجبات.","تصوير إندور وأوتدور بالمعدات المناسبة لكل شوت، مع الحفاظ عليها.","أستطيع بناء خط إنتاج أي براند: اختيار أجود الأقمشة وأحدث الموديلات والقصات والألوان لكل موسم خلال السنة.","خلفية كبيرة في العروض السنوية والموسمية.","أغلفة وتصاميم على الصور وقوالب وبوسترات."],
 growH:"النمو والإعلانات",
 grow:["نشر المحتوى بالشكل الصحيح مع جدولة زمنية للظهور على السوشيال ميديا.","زيادة التفاعل على المحتوى.","زيادة الريتش والفولورز بسرعة وفعالية.","تحويل أي زائر إلى مشتري.","إعلانات ميتا وتيك توك وسناب شات، خصوصًا للفاشون والملابس.","استراتيجية سوشيال ميديا لكل مشروع."],
 igH:"شغلي على إنستجرام",igP:"صور وريلز وريبوست لأحدث أعمالي، بتحديث مستمر.",
@@ -435,7 +438,7 @@ s3t:"التسويق وإعلانات ميتا",s3d:"استراتيجية سوش�
 s4t:"صور وفيديو بالذكاء الاصطناعي",s4d:"أدوات الذكاء الاصطناعي لتوليد الصور ومونتاج الفيديو وإنتاج المحتوى بسرعة.",
 quote:"كل محتوى أصنعه مصمم لتحقيق نتائج، وليس لمجرد أن يبدو جميلًا.",
 p1:"بدأت وراء الكاميرا كمصور أزياء ومنتجات، وهذه الخلفية البصرية تشكّل طريقتي في وضع الاستراتيجية وإدارة جلسات التصوير وبناء المتاجر الإلكترونية.",
-p2:"أعمالي تمتد بين الأزياء والجمال والطعام والتجزئة والتجارة الإلكترونية: سوشيال ميديا ومتاجر إلكترونية مبنية على التفاعل والمبيعات.",
+p2:"أعمل مع علامات الأزياء والجمال والطعام والتجزئة والتجارة الإلكترونية التي تهتم بالجودة وتريد أن يحقق حضورها الرقمي تفاعلًا ومبيعات.",
 b1:"تصوير المنتجات: قطع غيار السيارات ومستحضرات التجميل والعطور وكل الأنواع",b2:"متاجر شوبيفاي ومواقع احترافية",b3:"استراتيجية سوشيال ميديا وحملات إعلانية على ميتا",b4:"توليد الصور بالذكاء الاصطناعي ومونتاج الفيديو",b5:"هوية بصرية ولوحات إلهام وإدارة فنية",b6:"تحرير الصور بفوتوشوب ولايتروم",
 brandsH:"علامات عملت معها",expH:"الخبرات",earlier:"أعمال سابقة، 2012 – 2020",
 edu:"بكالوريوس الإعلام وفنون الاتصال، قسم الصحافة والعلاقات العامة، جامعة 6 أكتوبر.<br>دبلومة تصميم جرافيك (فوتوشوب وإليستريتور)، المركز الثقافي الروسي.<br>دبلومة اللغة الإنجليزية، AMIDEAST.<br>عضو النقابة العامة للصحافة والإعلام، لجنة الإعلام الإلكتروني (ديسمبر 2024 – الآن).<br>اللغات: العربية (لغة أم)، الإنجليزية (إتقان مهني).",
@@ -444,15 +447,15 @@ present:"الآن",label:"EN",title:"إبراهيم الصياد — صانع م
 band:["استراتيجية","تسليم سريع","براندينج","قطع غيار السيارات","مستحضرات التجميل","عطور","منيوهات الأكل","كافيهات","محلات","شقق","ريلز","شوبيفاي","إعلانات ميتا","محتوى بالذكاء الاصطناعي"]}};
 var E=[
 ["Freelance Social Media & Digital Content Specialist","أخصائي سوشيال ميديا ومحتوى رقمي (فريلانس)","Nov 2024 – {P}",
-"20+ projects in fashion, food, retail and automotive: social media management, photo and video, Meta Ads and AI visuals. Launched an online store from scratch.",
-"أكثر من 20 مشروعًا في الأزياء والطعام والتجزئة والسيارات: إدارة سوشيال ميديا وتصوير فوتوغرافي وفيديو وإعلانات ميتا ومحتوى بالذكاء الاصطناعي. وأطلقت متجرًا إلكترونيًا من الصفر."],
+"20+ projects in fashion, food, retail and automotive: social media management, photo and video, Meta Ads and AI visuals. Clients include Moez Mall, Polish, Memo, Joe, Dash, Serr Madghout, Rebel Store and Esteraad we Gdeed. Launched the CFS brand online from scratch.",
+"أكثر من 20 مشروعًا في الأزياء والطعام والتجزئة والسيارات: إدارة سوشيال ميديا وتصوير فوتوغرافي وفيديو وإعلانات ميتا ومحتوى بالذكاء الاصطناعي. من العملاء Moez Mall وPolish وMemo وJoe وDash وSerr Madghout وRebel Store وEsteraad we Gdeed، وأطلقت علامة CFS على الإنترنت من الصفر."],
 ["Art Director, Cairo Fashion Store","مدير فني، Cairo Fashion Store","Nov 2022 – Oct 2024","Led the creative direction for seasonal fashion campaigns.","قدت الإدارة الإبداعية لحملات الأزياء الموسمية."],
 ["Photographer, Odin – The Pool House","مصور، Odin – The Pool House","Sep – Oct 2022","High-end lifestyle and food photography.","تصوير راقٍ لأسلوب الحياة والطعام."],
 ["Fashion Photographer, Cairo Fashion Store","مصور أزياء، Cairo Fashion Store","May 2020 – Oct 2022","Fashion sessions focused on lighting and product detail.","جلسات تصوير أزياء بالتركيز على الإضاءة وتفاصيل المنتج."],
 ["Product Photographer & Art Director, NUT Botanicals","مصور منتجات ومدير فني، NUT Botanicals","Jan – Apr 2021","<span class=nw>E-commerce</span> product imagery and visual direction for botanical skincare campaigns.","صور منتجات للمتاجر الإلكترونية وتوجيه بصري لحملات العناية بالبشرة النباتية."],
 ["Stylist, Reload Production House","ستايليست، Reload Production House","Apr – May 2020","Styled and planned the visuals of a 20-episode series with photographers, makeup artists and set designers.","تصميم الإطلالات والتخطيط البصري لمسلسل من 20 حلقة بالتعاون مع المصورين وخبراء المكياج ومصممي الديكور."],
 ["Fashion Photographer, Vatrina","مصور أزياء، Vatrina","Feb – Mar 2020","<span class=nw>E-commerce</span> photography for footwear and fashion accessories, in studio and on location.","تصوير تجارة إلكترونية للأحذية وإكسسوارات الأزياء داخل الاستوديو وخارجه."],
-["Product Photographer, Bulgarian Rose EG","مصور منتجات، Bulgarian Rose EG","Aug 2019 – Mar 2020","Product photography for skincare, for e-commerce and social media.","تصوير منتجات للعناية بالبشرة، للمتاجر الإلكترونية ووسائل التواصل."],
+["Product Photographer, Bulgarian Rose EG","مصور منتجات، Bulgarian Rose EG","Aug 2019 – Mar 2020","Product photography for a premium skincare brand, for e-commerce and social media.","تصوير منتجات لعلامة عناية بالبشرة فاخرة، للمتاجر الإلكترونية ووسائل التواصل."],
 ["Art Director, Skin Paradise","مدير فني، Skin Paradise","Jan – Jul 2019","Built the visual identity for skincare campaigns and led the design and social media teams.","بناء الهوية البصرية لحملات العناية بالبشرة وقيادة فريقي التصميم والسوشيال ميديا."],
 ["Food Photographer, Capital One Holding","مصور طعام، Capital One Holding","Feb – Mar 2019","High-end food photography with macro detail for GulFood campaigns (Dubai, remote).","تصوير طعام راقٍ بتفاصيل ماكرو لحملات GulFood في دبي (عن بُعد)."],
 ["Fashion Photographer, Dollaby Egypt","مصور أزياء، Dollaby Egypt","Feb 2017 – Mar 2019","International fashion shoots on location, plus studio work focused on garment detail.","جلسات تصوير أزياء دولية في مواقع خارجية، وتصوير استوديو يركز على تفاصيل الملابس."],
@@ -488,37 +491,37 @@ document.getElementById("share").onclick=function(){var t=D[lang],b=this;try{if(
 if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(function(d){dl=d;applyCV(D[lang])}).catch(function(){})}
 
 /*CATS-START*/var CATS=[
- {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Lookbooks, e-commerce and editorial frames.",ar:"لوك بوك وتجارة إلكترونية ولقطات تحريرية."},items:[
-   {f:"media/work-01.webp",w:480,h:640,c:{en:"Streetwear lookbook, lit from one side so the fabric reads and the watch catches the light.",ar:"لوك بوك ستريت وير، بإضاءة من جهة واحدة ليظهر القماش وتلمع الساعة."}},
-   {f:"media/work-02.webp",w:480,h:640,c:{en:"Studio portrait, one hard light and a clean shadow to keep the figure graphic.",ar:"بورتريه استوديو بضوء واحد حاد وظل نظيف يحفظ قوة الشخصية في الكادر."}},
-   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Shirt film on the water, wide frame with the sky left open so the garment carries the shot.",ar:"فيلم قميص على الماء، كادر واسع مع مساحة سماء ليحمل القماش المشهد."}}
+ {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns, lookbooks and e-commerce shots for clothing brands.",ar:"حملات وكتالوجات وصور تجارة إلكترونية لبراندات الملابس."},items:[
+   {f:"media/work-01.webp",w:480,h:640,c:{en:"Streetwear campaign for a Cairo streetwear label.",ar:"حملة ستريت وير لبراند ملابس في القاهرة."}},
+   {f:"media/work-02.webp",w:480,h:640,c:{en:"Studio portrait for a menswear lookbook.",ar:"بورتريه استوديو لكتالوج ملابس رجالي."}},
+   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Club Privé shirt film, shot on the Nile.",ar:"فيلم قميص Club Privé، مصور على النيل."}}
   ]},
  {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot to show the detail.",ar:"قطع غيار وإكسسوارات، مصورة لإظهار التفاصيل."},items:[
-   {f:"media/work-03.webp",w:512,h:640,c:{en:"Air filter ad post: the part in the frame, the detail and the offer underneath.",ar:"إعلان فلتر هواء: القطعة في الكادر والتفاصيل والعرض تحتها."},nc:1},
-   {f:"media/work-04.webp",w:512,h:640,c:{en:"Pack shot on white, flat light so the pleats and the seal both read.",ar:"صورة منتج على أبيض بإضاءة مسطحة تُظهر الطيات والسيل."},nc:1},
-   {f:"media/work-05.webp",w:480,h:640,c:{en:"Spark plug set, angled light to separate the metal from the black case.",ar:"طقم بوجيهات بإضاءة مائلة تفصل المعدن عن العلبة السوداء."},nc:1},
-   {v:"media/reel-02.mp4",p:"media/reel-02.webp",r:"9:16",c:{en:"Inside the workshop: parts, shelves and service, held in one slow move.",ar:"داخل الورشة: قطع وأرفف وخدمة، في حركة واحدة هادئة."}}
+   {f:"media/work-03.webp",w:512,h:640,c:{en:"Chery Tiggo 3 air filter ad for an auto parts store.",ar:"إعلان فلتر هواء شيري تيجو 3 لمتجر قطع غيار سيارات."}},
+   {f:"media/work-04.webp",w:512,h:640,c:{en:"Chery Tiggo 3 air filter pack shot for the same campaign.",ar:"فلتر هواء شيري تيجو 3 على خلفية بيضاء لنفس الحملة."}},
+   {f:"media/work-05.webp",w:480,h:640,c:{en:"Spark plug set shot for an auto parts store.",ar:"طقم بوجيهات لمتجر قطع غيار سيارات."}},
+   {v:"media/reel-02.mp4",p:"media/reel-02.webp",r:"9:16",c:{en:"Inside an auto parts store: stock, shelves and service.",ar:"داخل متجر قطع غيار: مخزون وأرفف وخدمة."}}
   ]},
- {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Clean product images: shape, surface and detail.",ar:"صور منتجات نظيفة: شكل وسطح وتفصيلة."},items:[
-   {f:"media/work-06.webp",w:480,h:640,c:{en:"Watch macro on the wrist, raking light to pull the dial texture and the case edges.",ar:"ماكرو ساعة على المعصم، بإضاءة جانبية تُبرز ملمس المينا وحواف العلبة."}},
-   {f:"media/work-07.webp",w:522,h:640,c:{en:"Shirt flat lay on concrete, soft light so the stripes stay clean and the embroidery sits.",ar:"قميص مسطح على خرسانة، بإضاءة ناعمة تحفظ نظافة الخطوط ووضوح التطريز."}}
+ {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Clean product images built for a store page.",ar:"صور منتجات نظيفة جاهزة لصفحة متجر."},items:[
+   {f:"media/work-06.webp",w:480,h:640,c:{en:"Audemars Piguet x Swatch macro for a product drop.",ar:"ماكرو Audemars Piguet x Swatch لطرح منتج."}},
+   {f:"media/work-07.webp",w:522,h:640,c:{en:"Pinstriped shirt flat lay for an e-commerce drop.",ar:"قميص مقلم مسطح لطرح تجارة إلكترونية."}}
   ]},
  {id:"beauty",h:{en:"Perfume & cosmetics",ar:"عطور وتجميل"},p:{en:"Bottles, packaging and textures.",ar:"زجاجات وتغليف وملمس."},items:[
-   {f:"media/work-08.webp",w:480,h:640,c:{en:"Still life on carved wood: warm light, dark surround, one bright point to hold the eye.",ar:"تصوير ساكن على خشب محفور: ضوء دافئ ومحيط غامق ونقطة لامعة تُثبّت العين."}},
-   {f:"media/work-09.webp",w:640,h:424,c:{en:"Still life with a long shadow: cool light, one direction, keeping the frame quiet.",ar:"تصوير ساكن بظل طويل: ضوء بارد واتجاه واحد يحفظ هدوء الكادر."}}
+   {f:"media/work-08.webp",w:480,h:640,c:{en:"Beauty device and product cards, styled on carved wood.",ar:"جهاز تجميل وكروت منتجات على خشب محفور."}},
+   {f:"media/work-09.webp",w:640,h:424,c:{en:"Carolina Herrera Good Girl still life.",ar:"تصوير ساكن لعطر Carolina Herrera Good Girl."}}
   ]},
  {id:"stores",h:{en:"Stores & spaces",ar:"متاجر ومساحات"},p:{en:"Storefronts, retail interiors and property, shot as short films.",ar:"واجهات ومتاجر ومساحات سكنية، مصورة كأفلام قصيرة."},items:[
-   {v:"media/reel-03.mp4",p:"media/reel-03.webp",r:"9:16",c:{en:"Retail interior: aisle lines and ceiling light leading the eye to the stock.",ar:"داخل متجر: خطوط الممرات وإضاءة السقف تقود العين إلى المخزون."}},
-   {v:"media/reel-04.mp4",p:"media/reel-04.webp",r:"9:16",c:{en:"Rails and stock, shot close so colour does the work.",ar:"أرفف ومخزون، بلقطة قريبة لتقوم الألوان بالدور."}},
-   {v:"media/reel-05.mp4",p:"media/reel-05.webp",r:"9:16",c:{en:"Storefront to interior in one move, keeping the light consistent.",ar:"من الواجهة إلى الداخل في حركة واحدة، مع ثبات الإضاءة."}},
-   {v:"media/reel-06.mp4",p:"media/reel-06.webp",r:"9:16",c:{en:"Exterior and grounds at low sun, so the entrance reads against the sky.",ar:"الواجهة والمساحات الخارجية في شمس منخفضة، ليظهر المدخل على السماء."}}
+   {v:"media/reel-03.mp4",p:"media/reel-03.webp",r:"9:16",c:{en:"44 Store: retail interior and stock.",ar:"متجر 44: تصميم داخلي ومخزون."}},
+   {v:"media/reel-04.mp4",p:"media/reel-04.webp",r:"9:16",c:{en:"Rebel: rails, stock and signage.",ar:"Rebel: أرفف ومخزون وواجهة."}},
+   {v:"media/reel-05.mp4",p:"media/reel-05.webp",r:"9:16",c:{en:"Memo: storefront and interior.",ar:"Memo: واجهة المتجر ومن الداخل."}},
+   {v:"media/reel-06.mp4",p:"media/reel-06.webp",r:"9:16",c:{en:"Residential development: exterior, entrance and interiors.",ar:"مشروع سكني: الواجهة والمدخل والوحدات."}}
   ]},
  {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus and plating.",ar:"مطابخ ومنيو وتقديم."},items:[
-   {f:"media/work-10.webp",w:515,h:640,c:{en:"Cookie range, overhead and close, warm light on the icing.",ar:"تشكيلة كوكيز، من أعلى وقريبة، بضوء دافئ على السكر."},nc:1},
-   {f:"media/work-11.webp",w:515,h:640,c:{en:"Croissant close-up, side light to open the layers.",ar:"لقطة قريبة للكرواسون، بإضاءة جانبية تفتح الطبقات."},nc:1},
-   {f:"media/work-12.webp",w:515,h:640,c:{en:"Pastry spread, overhead and full frame.",ar:"تشكيلة معجنات، من أعلى وكادر ممتلئ."},nc:1},
-   {v:"media/reel-07.mp4",p:"media/reel-07.webp",r:"9:16",c:{en:"Kitchen and service: hands, steel and the pass, held in one take.",ar:"المطبخ والخدمة: أيدٍ وستانلس وباس، في لقطة واحدة."}},
-   {v:"media/reel-08.mp4",p:"media/reel-08.webp",r:"9:16",c:{en:"Prep and plating, shot at the counter so the work leads the frame.",ar:"تحضير وتقديم، مصور عند الكاونتر ليكون العمل هو بطل الكادر."}}
+   {f:"media/work-10.webp",w:515,h:640,c:{en:"Karakeesh Bakery: branded cookie range for a bakery client.",ar:"كريكيش بيكري: تشكيلة كوكيز لعميل مخبوزات."}},
+   {f:"media/work-11.webp",w:515,h:640,c:{en:"Karakeesh Bakery: croissant close-up for the menu.",ar:"كريكيش بيكري: لقطة قريبة للكرواسون للمنيو."}},
+   {f:"media/work-12.webp",w:515,h:640,c:{en:"Karakeesh Bakery: pastry spread for the online order launch.",ar:"كريكيش بيكري: تشكيلة معجنات لإطلاق الطلب أونلاين."}},
+   {v:"media/reel-07.mp4",p:"media/reel-07.webp",r:"9:16",c:{en:"Kitchen and service at a restaurant.",ar:"المطبخ والخدمة في مطعم."}},
+   {v:"media/reel-08.mp4",p:"media/reel-08.webp",r:"9:16",c:{en:"Food prep and plating for a restaurant.",ar:"تحضير وتقديم الأكل لمطعم."}}
   ]}
 ];/*CATS-END*/
 var VID=[];
@@ -561,10 +564,10 @@ function buildWork(t){
     var figs=c.items.map(function(it){
       if(it.v){
         var cls=it.r==="16:9"?"v169":(it.r==="1:1"?"v11":"v916");
-        return '<figure class="v '+cls+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span>'+(it.nc?'':'<figcaption>'+it.c[lang]+'</figcaption>')+'</figure>';
+        return '<figure class="v '+cls+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
       }
       var wide=it.w>it.h?' class="wide"':'';
-      return '<figure'+wide+'><img src="'+it.f+'" alt="" width="'+it.w+'" height="'+it.h+'" loading="lazy" decoding="async">'+(it.nc?'':'<figcaption>'+it.c[lang]+'</figcaption>')+'</figure>';
+      return '<figure'+wide+'><img src="'+it.f+'" alt="" width="'+it.w+'" height="'+it.h+'" loading="lazy" decoding="async"><figcaption>'+it.c[lang]+'</figcaption></figure>';
     }).join("");
     var odd=c.items.length%2===1?" odd":"";
     return '<div class="cat"><h3>'+c.h[lang]+'</h3><p>'+c.p[lang]+'</p><div class="cgrid'+odd+'">'+figs+'</div></div>';
