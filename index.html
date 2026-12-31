@@ -174,7 +174,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 @media(min-width:760px){.cgrid figure.cb.wide img{aspect-ratio:16/9}}
 .cgrid figure.cb figcaption{position:static;inset:auto;background:none;color:var(--text);padding:8px 2px 0;font-size:.78rem;font-weight:700;line-height:1.25}
 .cgrid.odd figure.cb:last-child:not(.v){aspect-ratio:auto;min-height:0}
-#cats{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none}
+#cats{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;transition:height .28s ease}
 #cats::-webkit-scrollbar{display:none}
 #cats>.cat{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
 .carousel{display:flex;align-items:center;justify-content:center;gap:16px;margin:16px 0 4px}
@@ -646,6 +646,8 @@ function carSync(){
   var s=document.getElementById("cats"),dots=document.getElementById("cdots");
   if(!s||!dots)return;
   var i=carIndex(),n=carPanels().length;
+  var ps=carPanels();
+  if(ps[i]&&ps[i].offsetHeight>0)s.style.height=ps[i].offsetHeight+"px";
   [].slice.call(dots.children).forEach(function(d,k){d.setAttribute("aria-current",k===i?"true":"false")});
   var pv=document.querySelector("#carousel .prev"),nx=document.querySelector("#carousel .next");
   if(pv)pv.disabled=(i<=0);
