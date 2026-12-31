@@ -25,10 +25,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .hero .tag{font-size:clamp(1.2rem,3.6vw,1.8rem);font-weight:600;max-width:24ch;margin:14px 0 6px;line-height:1.3}
 .hero .sub{max-width:46ch;opacity:.9}
 .acts{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:30px;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.35);list-style:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.35);list-style:none}
 @media(min-width:700px){.stats{grid-template-columns:repeat(3,1fr)}}
 .stats b{font-family:'Anton','Cairo',sans-serif;font-weight:400;font-size:3rem;line-height:1;display:block}
 .stats span{font-size:.9rem;opacity:.85}
+@media(max-width:430px){.stats{gap:14px}.stats b{font-size:2.3rem}.stats span{font-size:.82rem}}
 .band{background:var(--sun);color:#0A0C24;overflow:hidden;white-space:nowrap;padding:14px 0;direction:ltr}
 .band div{display:inline-block;animation:slide 40s linear infinite;font-family:'Anton','Cairo',sans-serif;font-size:1.5rem;text-transform:uppercase}
 .band span{padding:0 22px}
