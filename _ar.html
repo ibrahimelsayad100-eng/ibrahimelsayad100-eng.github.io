@@ -491,56 +491,37 @@ document.getElementById("share").onclick=function(){var t=D[lang],b=this;try{if(
 if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(function(d){dl=d;applyCV(D[lang])}).catch(function(){})}
 
 /*CATS-START*/var CATS=[
- {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns and lookbooks for clothing labels.",ar:"حملات وكتالوجات لبراندات ملابس."},items:[
-   {f:"media/work-01.webp",w:480,h:640,c:{en:"Hard light from above, the figure black on a white floor. The cap is the only colour in it.",ar:"نور قوي من فوق، الأسود على أرضية بيضا. الكاب هو اللون الوحيد."}},
-   {f:"media/work-02.webp",w:480,h:640,c:{en:"Straight on against the wall, one light so the shadow climbs behind him. Cut at the shin.",ar:"قدام على الحيطة، نور واحد والظل طالع وراه. والكادر قاطع عند الرجل."}},
-   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Locked off at the river wall, the city across the water. Model turns to show the back.",ar:"كاميرا ثابتة عند سور النيل، المدينة على البر التاني. والموديل بيلف يوري ضهره."}}
+ {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns, lookbooks and e-commerce shots for clothing brands.",ar:"حملات وكتالوجات وصور تجارة إلكترونية لبراندات الملابس."},items:[
+   {f:"media/work-01.webp",w:480,h:640,c:{en:"Streetwear campaign for a Cairo streetwear label.",ar:"حملة ستريت وير لبراند ملابس في القاهرة."}},
+   {f:"media/work-02.webp",w:480,h:640,c:{en:"Studio portrait for a menswear lookbook.",ar:"بورتريه استوديو لكتالوج ملابس رجالي."}},
+   {v:"media/reel-01.mp4",p:"media/reel-01.webp",r:"16:9",c:{en:"Club Privé shirt film, shot on the Nile.",ar:"فيلم قميص Club Privé، مصور على النيل."}}
   ]},
- {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot close.",ar:"قطع غيار وإكسسوارات، من قريب."},items:[
-   {f:"media/work-03.webp",w:512,h:640,c:{en:"Product cut out on a dark ground, headline stacked above it. Green running through the type.",ar:"تصميم إعلاني: المنتج مقطوع على خلفية غامقة والكلام فوقه. الأخضر رابط بين الاتنين."}},
-   {f:"media/work-05.webp",w:480,h:640,c:{en:"Soft box overhead, white sweep below. The case edge is the only hard line.",ar:"سوفت بوكس من فوق وأرضية بيضا. حرف العلبة هو الخط القاسي الوحيد."}},
+ {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot to show the detail.",ar:"قطع غيار وإكسسوارات، مصورة لإظهار التفاصيل."},items:[
+   {f:"media/work-03.webp",w:512,h:640,c:{en:"Chery Tiggo 3 air filter ad for an auto parts store.",ar:"إعلان فلتر هواء شيري تيجو 3 لمتجر قطع غيار سيارات."}},
+   {f:"media/work-04.webp",w:512,h:640,c:{en:"Chery Tiggo 3 air filter pack shot for the same campaign.",ar:"فلتر هواء شيري تيجو 3 على خلفية بيضاء لنفس الحملة."}},
+   {f:"media/work-05.webp",w:480,h:640,c:{en:"Spark plug set shot for an auto parts store.",ar:"طقم بوجيهات لمتجر قطع غيار سيارات."}},
+   {v:"media/reel-02.mp4",p:"media/reel-02.webp",r:"9:16",c:{en:"Inside an auto parts store: stock, shelves and service.",ar:"داخل متجر قطع غيار: مخزون وأرفف وخدمة."}}
   ]},
- {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Product images made for a store page.",ar:"صور منتجات معمولة لصفحة متجر."},items:[
-   {f:"media/work-06.webp",w:480,h:640,c:{en:"Right up on the wrist, the strap running out of the bottom of frame. Dial the only sharp thing.",ar:"قريب جدا من الرسغ، والسوار بيخرج من تحت الكادر. الوش هو الحاجة الحادة الوحيدة."}},
-   {f:"media/work-07.webp",w:522,h:640,c:{en:"Overhead on bare concrete, one low soft light for long fold shadows.",ar:"متصوّر من فوق على خرسانة، ونور ناعم واطي عشان ظل الطيّة يطول."}}
+ {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Clean product images built for a store page.",ar:"صور منتجات نظيفة جاهزة لصفحة متجر."},items:[
+   {f:"media/work-06.webp",w:480,h:640,c:{en:"Audemars Piguet x Swatch macro for a product drop.",ar:"ماكرو Audemars Piguet x Swatch لطرح منتج."}},
+   {f:"media/work-07.webp",w:522,h:640,c:{en:"Pinstriped shirt flat lay for an e-commerce drop.",ar:"قميص مقلم مسطح لطرح تجارة إلكترونية."}}
   ]},
  {id:"beauty",h:{en:"Perfume & cosmetics",ar:"عطور وتجميل"},p:{en:"Bottles, packaging and textures.",ar:"زجاجات وتغليف وملمس."},items:[
-   {f:"media/work-08.webp",w:480,h:640,c:{en:"Light in from the right, the carved wood picking up texture. Products laid in the middle.",ar:"الضوء جاي من اليمين، والخشب المحفور بيلمع ملمسه. المنتجات في النص."}},
-   {f:"media/work-09.webp",w:640,h:424,c:{en:"One light from the left, the shadow thrown hard on the wall. Box centred, flowers in from the left.",ar:"لمبة واحدة من الشمال، والظل واقع تقيل على الحيطة. العلبة في النص والورد جاي من الشمال."}}
+   {f:"media/work-08.webp",w:480,h:640,c:{en:"Beauty device and product cards, styled on carved wood.",ar:"جهاز تجميل وكروت منتجات على خشب محفور."}},
+   {f:"media/work-09.webp",w:640,h:424,c:{en:"Carolina Herrera Good Girl still life.",ar:"تصوير ساكن لعطر Carolina Herrera Good Girl."}}
   ]},
- {id:"stores",h:{en:"Stores & spaces",ar:"متاجر ومساحات"},p:{en:"Storefronts, interiors and property, filmed.",ar:"واجهات ومتاجر ووحدات سكنية، فيديو."},items:[
-   {v:"media/reel-03.mp4",p:"media/reel-03.webp",r:"9:16",c:{en:"Opens on the shopfront straight on, then walks in through the rails. Shop light only, colour left alone.",ar:"بيفتح على واجهة المحل من قدام، وبعدين يمشي جوه بين الرفوف. نور المحل بس، والألوان زي ما هي."}},
-   {v:"media/reel-04.mp4",p:"media/reel-04.webp",r:"9:16",c:{en:"Hand-held along the rails, trainers stacked above. Shop light, no fill.",ar:"محمول على طول الرفوف والجزمة مركونة فوق. نور المحل، من غير فيل."}},
-   {v:"media/reel-05.mp4",p:"media/reel-05.webp",r:"9:16",c:{en:"Rails first, then out to the shopfront lit up at night. Available light, no grade.",ar:"الرفوف الأول، وبعدين الواجهة منوّرة بالليل. نور الموجود، من غير معالجة."}},
-   {v:"media/reel-06.mp4",p:"media/reel-06.webp",r:"9:16",c:{en:"Walks the compound from the garden to the facade, then in through the door. Sun going down, night at the end.",ar:"بيلف الكومباوند من الجنينة للواجهة، وبعدين يدخل من الباب. الشمس بتغيب والليل بيدخل."}}
+ {id:"stores",h:{en:"Stores & spaces",ar:"متاجر ومساحات"},p:{en:"Storefronts, retail interiors and property, shot as short films.",ar:"واجهات ومتاجر ومساحات سكنية، مصورة كأفلام قصيرة."},items:[
+   {v:"media/reel-03.mp4",p:"media/reel-03.webp",r:"9:16",c:{en:"44 Store: retail interior and stock.",ar:"متجر 44: تصميم داخلي ومخزون."}},
+   {v:"media/reel-04.mp4",p:"media/reel-04.webp",r:"9:16",c:{en:"Rebel: rails, stock and signage.",ar:"Rebel: أرفف ومخزون وواجهة."}},
+   {v:"media/reel-05.mp4",p:"media/reel-05.webp",r:"9:16",c:{en:"Memo: storefront and interior.",ar:"Memo: واجهة المتجر ومن الداخل."}},
+   {v:"media/reel-06.mp4",p:"media/reel-06.webp",r:"9:16",c:{en:"Residential development: exterior, entrance and interiors.",ar:"مشروع سكني: الواجهة والمدخل والوحدات."}}
   ]},
- {id:"apartments",h:{en:"Apartments",ar:"الشقق"},p:{en:"A rental flat, shot room by room.",ar:"شقة للإيجار، متصورة أوضة أوضة."},items:[
-   {f:"media/work-17.webp",w:512,h:640,c:{en:"Shot from the doorway, headboard filling the middle third. Daylight, no fill.",ar:"من الباب، وظهور السرير مالي التلت الأوسط. نهار بس من غير فيل."}},
-   {f:"media/work-18.webp",w:512,h:640,c:{en:"A step wider, both lamps lit, the art hanging into the top of frame.",ar:"خطوة أوسع، اللمبتين شغالين، واللوحات داخلة في أعلى الكادر."}},
-   {f:"media/work-19.webp",w:512,h:640,c:{en:"Tight on the pendant against the glass block, wall going soft behind.",ar:"زووم على اللمبة قدام الطوب الزجاج، والحيطة ناعمة وراها."}},
-   {f:"media/work-20.webp",w:512,h:640,c:{en:"Table height, plant cutting the left, rail running out of frame right.",ar:"على ارتفاع الترابيزة، الزرعة بتقطع الشمال والسور بيخرج يمين."}},
-   {f:"media/work-21.webp",w:512,h:640,c:{en:"High angle on the cane seat, hard window light opening the weave.",ar:"عالي على قعدة الكرسي، ونور الشباك القوي بيفتح الجدلة."}},
-   {f:"media/work-22.webp",w:512,h:640,c:{en:"Corner to corner from the doorway, the window the only bright patch.",ar:"ركن لركن من الباب، والشباك هو البقعة المضوّية الوحيدة."}},
-   {f:"media/work-23.webp",w:512,h:640,c:{en:"Down low along the counter, the washer and oven fronts filling the bottom half.",ar:"وطي على طول الرخام، والغسالة والفرن ماليين نص الكادر التحتاني."}},
-   {f:"media/work-24.webp",w:512,h:640,c:{en:"Wide lens in a small room, camera level to keep the tiles straight.",ar:"لينز واسع في أوضة صغيرة، والكاميرا بالميزان عشان السيراميك يفضل مستقيم."}}
-  ]},
- {id:"tourism",h:{en:"Tourism & heritage",ar:"السياحة والأماكن التاريخية"},p:{en:"The Citadel, and the mosque inside it.",ar:"القلعة، والجامع اللي جواها."},items:[
-   {f:"media/work-25.webp",w:512,h:640,c:{en:"Eye level and wide, lamps filling the top half, crowd down in the third.",ar:"واسع من مستوى العين، النجف في النص الأعلى والناس في التلت التحتاني."}},
-   {f:"media/work-26.webp",w:512,h:640,c:{en:"Vanishing point straight down the walk, the columns closing in.",ar:"منظور نقطة واحدة في الممر، والعمدان بتقفل على بعض."}},
-   {f:"media/work-27.webp",w:512,h:640,c:{en:"Kneeling at the courtyard floor, the dome against open sky, exposed for stone.",ar:"قاعد على أرض الحوش، القبة قدام سما فاضية، والتعريض على الحجر."}}
-  ]},
- {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus, and plates going out.",ar:"مطابخ ومنيوهات وأطباق خارجة."},items:[
-   {f:"media/work-10.webp",w:515,h:640,c:{en:"Close in on the cookies, light from above left so the sugar catches. Cropped in tight.",ar:"لازق في الكوكيز، والنور من فوق شمال عشان السكر يلمع. كادر مقصوص قوي."}},
-   {f:"media/work-11.webp",w:515,h:640,c:{en:"Macro on the cut face, one light at ninety degrees to open the layers.",ar:"ماكرو على الوش المقطوع، ونور على تسعين درجة يفتح الطبقات."}},
-   {f:"media/work-12.webp",w:515,h:640,c:{en:"Cropped in on the pastries, light from above, the front row the sharpest.",ar:"مقصوص على الحلويات، والنور من فوق، وأول صف هو الحاد."}},
-   {v:"media/reel-07.mp4",p:"media/reel-07.webp",r:"9:16",c:{en:"Kitchen door open, the brigade working the oven and the pass. Kitchen light, warm grade.",ar:"باب المطبخ مفتوح، والشيف بين الفرن والباس. نور المطبخ، ومعالجة دافية."}},
-   {v:"media/reel-08.mp4",p:"media/reel-08.webp",r:"9:16",c:{en:"Starts tight on the vegetables, then cuts to the pot. Overhead light, no fill.",ar:"بيبدأ قريب من الخضار، وبعدين يقطع على الحلة. نور من فوق، من غير فيل."}}
-  ]},
- {id:"events",h:{en:"Events & hospitality",ar:"فعاليات وضيافة"},p:{en:"Resort days, dining and gatherings, shot on the day.",ar:"أيام منتجعات وضيافة وتجمعات، مصورة في يومها."},items:[
-   {f:"media/work-13.webp",w:520,h:640,c:{en:"Pool edge, the near pair half out of frame, loungers behind. Sun from the right, warm grade.",ar:"حرف المسبح، الاتنين القريبين نصهم بره الكادر والكراسي وراهم. شمس من اليمين، معالجة دافية."}},
-   {f:"media/work-14.webp",w:521,h:640,c:{en:"Standing height, the whole deck, loungers repeating back to the dune.",ar:"بمستوى الوقوف، التراس كله، والكراسي بتتكرر لحد الكثبان."}},
-   {f:"media/work-15.webp",w:521,h:640,c:{en:"Backlit at golden hour. Exposed for the highlights, faces left dark.",ar:"ورا في وقت الغروب. التعريض على الهايلايت والوشوش غامقة."}},
-   {f:"media/work-16.webp",w:512,h:640,c:{en:"From just above the plate, wide open, the cutlery crossing on the diagonal.",ar:"شوية فوق الطبق، فتحة واسعة، والشوكة بتقطع بالعرض."}}
+ {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus and plating.",ar:"مطابخ ومنيو وتقديم."},items:[
+   {f:"media/work-10.webp",w:515,h:640,c:{en:"Karakeesh Bakery: branded cookie range for a bakery client.",ar:"كريكيش بيكري: تشكيلة كوكيز لعميل مخبوزات."}},
+   {f:"media/work-11.webp",w:515,h:640,c:{en:"Karakeesh Bakery: croissant close-up for the menu.",ar:"كريكيش بيكري: لقطة قريبة للكرواسون للمنيو."}},
+   {f:"media/work-12.webp",w:515,h:640,c:{en:"Karakeesh Bakery: pastry spread for the online order launch.",ar:"كريكيش بيكري: تشكيلة معجنات لإطلاق الطلب أونلاين."}},
+   {v:"media/reel-07.mp4",p:"media/reel-07.webp",r:"9:16",c:{en:"Kitchen and service at a restaurant.",ar:"المطبخ والخدمة في مطعم."}},
+   {v:"media/reel-08.mp4",p:"media/reel-08.webp",r:"9:16",c:{en:"Food prep and plating for a restaurant.",ar:"تحضير وتقديم الأكل لمطعم."}}
   ]}
 ];/*CATS-END*/
 var VID=[];
