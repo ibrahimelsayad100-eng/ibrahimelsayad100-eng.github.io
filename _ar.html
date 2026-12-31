@@ -177,7 +177,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 #cats{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none}
 #cats::-webkit-scrollbar{display:none}
 #cats>.cat{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
-.carousel{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:26px}
+.carousel{display:flex;align-items:center;justify-content:center;gap:16px;margin:16px 0 4px}
 .cbtn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--text);font-size:1.4rem;line-height:1;display:grid;place-items:center;cursor:pointer;font-family:inherit;padding:0}
 .cbtn:hover:not([disabled]){border-color:var(--text);background:var(--lilac)}
 .cbtn[disabled]{opacity:.3;cursor:default}
@@ -248,8 +248,8 @@ html[lang=ar] .igcta a{font-family:'Cairo',sans-serif;font-weight:800}
 <section class="work" id="work"><div class="w">
   <h2 class="disp" data-k="workH"></h2>
   <p class="lead2" data-k="workP"></p>
-  <div id="cats"></div>
   <div class="carousel" id="carousel"><button class="cbtn prev" type="button" aria-label="Previous section">&lsaquo;</button><div class="cdots" id="cdots"></div><button class="cbtn next" type="button" aria-label="Next section">&rsaquo;</button></div>
+  <div id="cats"></div>
 </div></section>
 
 <section class="vid" id="video" hidden><div class="w">
