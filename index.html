@@ -154,6 +154,11 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 @media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}}
 @media(max-width:759px){.cgrid figure:not(.v):has(>img[src*="work-31"]){grid-column:1/-1;aspect-ratio:4/5;align-self:start;min-height:auto}}
 @media(max-width:759px){#cat-apartments .cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:4/5;min-height:auto}}
+.cgrid figure.cb:not(.v){aspect-ratio:auto;min-height:0;overflow:visible;background:transparent;align-self:start}
+.cgrid figure.cb img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
+.cgrid figure.cb.wide img{aspect-ratio:16/10}
+@media(min-width:760px){.cgrid figure.cb.wide img{aspect-ratio:16/9}}
+.cgrid figure.cb figcaption{position:static;inset:auto;background:none;color:var(--text);padding:8px 2px 0;font-size:.78rem;font-weight:700;line-height:1.25}
 .band a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .cgrid figure.v{background:#000}
 .cgrid figure.v916{aspect-ratio:9/16}
@@ -510,8 +515,10 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
    {f:"media/work-06.webp",w:480,h:640,c:{en:"Audemars Piguet x Swatch macro for a product drop.",ar:"ماكرو Audemars Piguet x Swatch لطرح منتج."}},
    {f:"media/work-07.webp",w:522,h:640,c:{en:"Pinstriped shirt flat lay for an e-commerce drop.",ar:"قميص مقلم مسطح لطرح تجارة إلكترونية."}}
   ]},
- {id:"beauty",h:{en:"Perfume & cosmetics",ar:"عطور وتجميل"},p:{en:"Bottles, packaging and textures.",ar:"زجاجات وتغليف وملمس."},items:[
+ {id:"beauty",cap:"below",h:{en:"Perfume & cosmetics",ar:"عطور وتجميل"},p:{en:"Bottles, packaging and textures.",ar:"زجاجات وتغليف وملمس."},items:[
+   {f:"media/work-39.webp",w:515,h:640,c:{en:"Perfume flat lay.",ar:"فلات لاي عطور."}},
    {f:"media/work-08.webp",w:480,h:640,c:{en:"Beauty device and product cards, styled on carved wood.",ar:"جهاز تجميل وكروت منتجات على خشب محفور."}},
+   {f:"media/work-40.webp",w:1030,h:644,c:{en:"Givenchy Dahlia Divin still life.",ar:"تصوير ساكن لعطر Givenchy Dahlia Divin."}},
    {f:"media/work-09.webp",w:640,h:424,c:{en:"Carolina Herrera Good Girl still life.",ar:"تصوير ساكن لعطر Carolina Herrera Good Girl."}},
    {f:"media/work-29.webp",w:1030,h:644,c:{en:"Cosmetics campaign shoot.",ar:"تصوير حملة مستحضرات تجميل."}}
   ]},
@@ -582,7 +589,8 @@ function buildWork(t){
         var cls=it.r==="16:9"?"v169":(it.r==="1:1"?"v11":"v916");
         return '<figure class="v '+cls+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
       }
-      var wide=it.w>it.h?' class="wide"':'';
+      var cls=((it.w>it.h?'wide ':'')+(c.cap==="below"?"cb":"")).trim();
+      var wide=cls?' class="'+cls+'"':'';
       return '<figure'+wide+'><img src="'+it.f+'" alt="'+it.c[lang].replace(/"/g,'')+'" width="'+it.w+'" height="'+it.h+'" loading="lazy" decoding="async"><figcaption>'+it.c[lang]+'</figcaption></figure>';
     }).join("");
     var odd=c.items.length%2===1?" odd":"";
