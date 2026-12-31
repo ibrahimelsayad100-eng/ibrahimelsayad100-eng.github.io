@@ -153,6 +153,8 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid figcaption{position:absolute;inset-inline:0;bottom:0;padding:10px 12px;color:#fff;font-size:.8rem;font-weight:700;line-height:1.25;background:linear-gradient(transparent,rgba(10,12,36,.92))}
 @media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}}
 @media(max-width:759px){.cgrid figure:not(.v):has(>img[src*="work-31"]){grid-column:1/-1;aspect-ratio:4/5;align-self:start;min-height:auto}}
+@media(max-width:759px){#cat-apartments .cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:4/5;min-height:auto}}
+.band a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .cgrid figure.v{background:#000}
 .cgrid figure.v916{aspect-ratio:9/16}
 .cgrid figure.v11{aspect-ratio:1/1}
@@ -393,7 +395,7 @@ brandsH:"Brands I have worked with",expH:"Experience",earlier:"Earlier work, 201
 edu:"Bachelor’s in Media and Communication Arts, Journalism and Public Relations department, October 6 University.<br>Diploma in Graphic Design (Photoshop & Illustrator), Russian Cultural Center.<br>English Language Diploma, AMIDEAST.<br>Member, General Syndicate of Press and Media, Electronic Media Committee (Dec 2024 – Present).<br>Languages: Arabic (native), English (professional working proficiency).",
 ctaH:"Let’s work together",ctaP:"Open to job offers and new projects. Pick whichever way suits you.",
 present:"Present",label:"عربي",title:"Ibrahim El Sayad | Content creator and social media specialist",
-band:["Strategy","Fast delivery","Branding","Auto parts","Cosmetics","Perfumes","Food menus","Cafés","Stores","Furniture","Apartments","Reels","Shopify","Meta Ads","AI content"]},
+bandAp:"Apartments",band:["Strategy","Fast delivery","Branding","Auto parts","Cosmetics","Perfumes","Food menus","Cafés","Stores","Furniture","Apartments","Reels","Shopify","Meta Ads","AI content"]},
 ar:{workH:"أعمال مختارة",vidH:"فيديو",vidP:"ريلز ومقاطع، طولية وعرضية.",workP:"صور وفيديو من صفحات العملاء. أنا اللي صورتها ومونتاجها ونشرتها.",wk1:"فلتر هواء شيري تيجو 3، اتصور إعلان لمتجر قطع غيار.",wk2:"حملة ستريت وير، اتصورت في القاهرة.",wk3:"زجاجة عطر على خشب محفور.",wk4:"بورتريه في الاستوديو لكتالوج رجالي.",wk5:"وش الساعة قريب، لطرح منتج.",wk6:"قميص مقلم مفروش للمتجر أونلاين.",wk7:"تيشيرت مغسول، قريب من القماش.",wk8:"قبعة بكت لصفحة ستريت وير.",wk9:"طقم بوجيهات لمتجر قطع غيار.",
 role:"صانع محتوى وأخصائي <span class=nw>سوشيال ميديا</span>",name:"إبراهيم<br>الصياد",
 tag:"أخطط الشغل، وأصوره، وأسلّمه خلص.",
@@ -446,7 +448,7 @@ brandsH:"براندات اشتغلت معاها",expH:"الخبرات",earlier:"
 edu:"بكالوريوس الإعلام وفنون الاتصال، قسم الصحافة والعلاقات العامة، جامعة 6 أكتوبر.<br>دبلومة تصميم جرافيك (فوتوشوب وإليستريتور)، المركز الثقافي الروسي.<br>دبلومة اللغة الإنجليزية، AMIDEAST.<br>عضو النقابة العامة للصحافة والإعلام، لجنة الإعلام الإلكتروني (ديسمبر 2024 – الآن).<br>اللغات: العربية (لغة أم)، الإنجليزية (إتقان مهني).",
 ctaH:"لنعمل معًا",ctaP:"متاح لفرص العمل والمشاريع الجديدة. اختار الطريقة اللي تريحك.",
 present:"الآن",label:"EN",title:"إبراهيم الصياد | صانع محتوى وأخصائي سوشيال ميديا",
-band:["استراتيجية","تسليم سريع","براندينج","قطع غيار السيارات","مستحضرات التجميل","عطور","منيوهات الأكل","كافيهات","محلات","أثاث","شقق","ريلز","شوبيفاي","إعلانات ميتا","محتوى بالذكاء الاصطناعي"]}};
+bandAp:"شقق",band:["استراتيجية","تسليم سريع","براندينج","قطع غيار السيارات","مستحضرات التجميل","عطور","منيوهات الأكل","كافيهات","محلات","أثاث","شقق","ريلز","شوبيفاي","إعلانات ميتا","محتوى بالذكاء الاصطناعي"]}};
 var E=[
 ["Freelance Social Media & Digital Content Specialist","أخصائي سوشيال ميديا ومحتوى رقمي (فريلانس)","Nov 2024 – {P}",
 "20+ projects in fashion, food, retail and automotive: social media management, photo and video, Meta Ads and AI visuals. Clients include Moez Mall, Polish, Memo, Joe, Dash, Serr Madghout, Rebel Store and Esteraad we Gdeed. Launched the CFS brand online from scratch.",
@@ -519,6 +521,15 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
   ]},
  {id:"furniture",h:{en:"Furniture & interiors",ar:"أثاث وديكور"},p:{en:"Showroom interiors, filmed.",ar:"معارض الأثاث من الداخل، فيلم."},items:[
    {v:"media/reel-09.mp4",p:"media/reel-09.webp",r:"9:16",c:{en:"Furniture showroom film for Divano.",ar:"فيلم معرض أثاث لـ Divano."}}
+  ]},
+ {id:"apartments",h:{en:"Apartments & villas",ar:"شقق وفيلات"},p:{en:"Listing photos, interiors and furnishing.",ar:"صور إعلانات وتصميم داخلي وتأثيث."},items:[
+   {f:"media/work-32.webp",w:515,h:640,c:{en:"Villa interior.",ar:"تصميم داخلي لفيلا."}},
+   {f:"media/work-33.webp",w:515,h:640,c:{en:"Villa lounge and dining.",ar:"صالة وسفرة فيلا."}},
+   {f:"media/work-34.webp",w:515,h:640,c:{en:"Airbnb bedroom, styled.",ar:"غرفة نوم Airbnb مجهزة."}},
+   {f:"media/work-35.webp",w:515,h:640,c:{en:"Cane chair detail, Airbnb furnishing.",ar:"تفصيلة كرسي خيزران، تأثيث Airbnb."}},
+   {f:"media/work-36.webp",w:515,h:640,c:{en:"Airbnb living room.",ar:"غرفة معيشة Airbnb."}},
+   {f:"media/work-37.webp",w:515,h:640,c:{en:"Airbnb bathroom.",ar:"حمام Airbnb."}},
+   {f:"media/work-38.webp",w:515,h:640,c:{en:"Apartment kitchen.",ar:"مطبخ شقة."}}
   ]},
  {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus and plating.",ar:"مطابخ ومنيو وتقديم."},items:[
    {f:"media/work-10.webp",w:515,h:640,c:{en:"Karakeesh Bakery: branded cookie range for a bakery client.",ar:"كريكيش بيكري: تشكيلة كوكيز لعميل مخبوزات."}},
@@ -595,7 +606,7 @@ function render(){
   [].forEach.call(document.querySelectorAll("[data-k]"),function(n){n.innerHTML=t[n.dataset.k]});
   buildWork(t);
   document.getElementById("lang").textContent=t.label;
-  var b=t.band.map(function(x){return"<span>"+x+"</span>"}).join("");
+  var b=t.band.map(function(x){return"<span>"+(x===t.bandAp?'<a href="#cat-apartments">'+x+"</a>":x)+"</span>"}).join("");
   document.getElementById("band").innerHTML=b+b;
   document.getElementById("tl1").innerHTML=E.slice(0,5).map(function(e){return li(e,t)}).join("");
   document.getElementById("tl2").innerHTML=E.slice(5).map(function(e){return li(e,t)}).join("");
