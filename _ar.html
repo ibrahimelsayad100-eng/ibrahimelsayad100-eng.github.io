@@ -154,11 +154,6 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 @media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}}
 @media(max-width:759px){.cgrid figure:not(.v):has(>img[src*="work-31"]){grid-column:1/-1;aspect-ratio:4/5;align-self:start;min-height:auto}}
 @media(max-width:759px){#cat-apartments .cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:4/5;min-height:auto}}
-.cgrid figure.cb:not(.v){aspect-ratio:auto;min-height:0;overflow:visible;background:transparent;align-self:start}
-.cgrid figure.cb img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
-.cgrid figure.cb.wide img{aspect-ratio:16/10}
-@media(min-width:760px){.cgrid figure.cb.wide img{aspect-ratio:16/9}}
-.cgrid figure.cb figcaption{position:static;inset:auto;background:none;color:var(--text);padding:8px 2px 0;font-size:.78rem;font-weight:700;line-height:1.25}
 .band a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .cgrid figure.v{background:#000}
 .cgrid figure.v916{aspect-ratio:9/16}
@@ -173,6 +168,16 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/10}
 @media(min-width:760px){.cgrid figure.wide{grid-column:1/-1;aspect-ratio:16/9}}
 @media(min-width:760px){.cgrid figure.solo:not(.wide):not(.v169){grid-column:1/-1;justify-self:center;width:min(100%,340px)}}
+.cgrid figure.cb:not(.v){aspect-ratio:auto;min-height:0;overflow:visible;background:transparent;align-self:start}
+.cgrid figure.cb img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
+.cgrid figure.cb.wide img{aspect-ratio:16/10}
+@media(min-width:760px){.cgrid figure.cb.wide img{aspect-ratio:16/9}}
+.cgrid figure.cb figcaption{position:static;inset:auto;background:none;color:var(--text);padding:8px 2px 0;font-size:.78rem;font-weight:700;line-height:1.25}
+.igcta{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;margin:14px 0 2px}
+.igcta p{margin:0;color:var(--mute);font-size:.84rem;font-weight:600;line-height:1.3}
+.igcta a{display:inline-flex;align-items:center;gap:6px;flex:none;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;color:var(--text);font-size:.8rem;font-weight:800;line-height:1;text-decoration:none}
+.igcta a:hover{border-color:var(--text);background:var(--lilac)}
+html[lang=ar] .igcta a{font-family:'Cairo',sans-serif;font-weight:800}
 .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-items:start}
 @media(min-width:760px){.vgrid{grid-template-columns:repeat(3,1fr);gap:14px}}
 .vgrid .v{position:relative;border-radius:14px;overflow:hidden;background:#000}
@@ -400,7 +405,7 @@ brandsH:"Brands I have worked with",expH:"Experience",earlier:"Earlier work, 201
 edu:"Bachelor’s in Media and Communication Arts, Journalism and Public Relations department, October 6 University.<br>Diploma in Graphic Design (Photoshop & Illustrator), Russian Cultural Center.<br>English Language Diploma, AMIDEAST.<br>Member, General Syndicate of Press and Media, Electronic Media Committee (Dec 2024 – Present).<br>Languages: Arabic (native), English (professional working proficiency).",
 ctaH:"Let’s work together",ctaP:"Open to job offers and new projects. Pick whichever way suits you.",
 present:"Present",label:"عربي",title:"Ibrahim El Sayad | Content creator and social media specialist",
-bandAp:"Apartments",band:["Strategy","Fast delivery","Branding","Auto parts","Cosmetics","Perfumes","Food menus","Cafés","Stores","Furniture","Apartments","Reels","Shopify","Meta Ads","AI content"]},
+bandAp:"Apartments",igLine:"Part of the work. More on Instagram.",igCta:"Instagram",band:["Strategy","Fast delivery","Branding","Auto parts","Cosmetics","Perfumes","Food menus","Cafés","Stores","Furniture","Apartments","Reels","Shopify","Meta Ads","AI content"]},
 ar:{workH:"أعمال مختارة",vidH:"فيديو",vidP:"ريلز ومقاطع، طولية وعرضية.",workP:"صور وفيديو من صفحات العملاء. أنا اللي صورتها ومونتاجها ونشرتها.",wk1:"فلتر هواء شيري تيجو 3، اتصور إعلان لمتجر قطع غيار.",wk2:"حملة ستريت وير، اتصورت في القاهرة.",wk3:"زجاجة عطر على خشب محفور.",wk4:"بورتريه في الاستوديو لكتالوج رجالي.",wk5:"وش الساعة قريب، لطرح منتج.",wk6:"قميص مقلم مفروش للمتجر أونلاين.",wk7:"تيشيرت مغسول، قريب من القماش.",wk8:"قبعة بكت لصفحة ستريت وير.",wk9:"طقم بوجيهات لمتجر قطع غيار.",
 role:"صانع محتوى وأخصائي <span class=nw>سوشيال ميديا</span>",name:"إبراهيم<br>الصياد",
 tag:"أخطط الشغل، وأصوره، وأسلّمه خلص.",
@@ -453,7 +458,7 @@ brandsH:"براندات اشتغلت معاها",expH:"الخبرات",earlier:"
 edu:"بكالوريوس الإعلام وفنون الاتصال، قسم الصحافة والعلاقات العامة، جامعة 6 أكتوبر.<br>دبلومة تصميم جرافيك (فوتوشوب وإليستريتور)، المركز الثقافي الروسي.<br>دبلومة اللغة الإنجليزية، AMIDEAST.<br>عضو النقابة العامة للصحافة والإعلام، لجنة الإعلام الإلكتروني (ديسمبر 2024 – الآن).<br>اللغات: العربية (لغة أم)، الإنجليزية (إتقان مهني).",
 ctaH:"لنعمل معًا",ctaP:"متاح لفرص العمل والمشاريع الجديدة. اختار الطريقة اللي تريحك.",
 present:"الآن",label:"EN",title:"إبراهيم الصياد | صانع محتوى وأخصائي سوشيال ميديا",
-bandAp:"شقق",band:["استراتيجية","تسليم سريع","براندينج","قطع غيار السيارات","مستحضرات التجميل","عطور","منيوهات الأكل","كافيهات","محلات","أثاث","شقق","ريلز","شوبيفاي","إعلانات ميتا","محتوى بالذكاء الاصطناعي"]}};
+bandAp:"شقق",igLine:"جزء من الشغل. المزيد على إنستجرام.",igCta:"إنستجرام",band:["استراتيجية","تسليم سريع","براندينج","قطع غيار السيارات","مستحضرات التجميل","عطور","منيوهات الأكل","كافيهات","محلات","أثاث","شقق","ريلز","شوبيفاي","إعلانات ميتا","محتوى بالذكاء الاصطناعي"]}};
 var E=[
 ["Freelance Social Media & Digital Content Specialist","أخصائي سوشيال ميديا ومحتوى رقمي (فريلانس)","Nov 2024 – {P}",
 "20+ projects in fashion, food, retail and automotive: social media management, photo and video, Meta Ads and AI visuals. Clients include Moez Mall, Polish, Memo, Joe, Dash, Serr Madghout, Rebel Store and Esteraad we Gdeed. Launched the CFS brand online from scratch.",
@@ -593,7 +598,8 @@ function buildWork(t){
       return '<figure'+wide+'><img src="'+it.f+'" alt="'+it.c[lang].replace(/"/g,'')+'" width="'+it.w+'" height="'+it.h+'" loading="lazy" decoding="async"><figcaption>'+it.c[lang]+'</figcaption></figure>';
     }).join("");
     var odd=c.items.length%2===1?" odd":"";
-    return '<div class="cat" id="cat-'+c.id+'"><h3>'+c.h[lang]+'</h3><p>'+c.p[lang]+'</p><div class="cgrid'+odd+'">'+figs+'</div></div>';
+    var igcta='<div class="igcta"><p>'+t.igLine+'</p><a href="'+C.ig+'" target="_blank" rel="noopener">'+t.igCta+' \u2197</a></div>';
+    return '<div class="cat" id="cat-'+c.id+'"><h3>'+c.h[lang]+'</h3><p>'+c.p[lang]+'</p><div class="cgrid'+odd+'">'+figs+'</div>'+igcta+'</div>';
   }).join("");
   wireVids(box);
   soloPass(box);
