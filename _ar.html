@@ -149,7 +149,7 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cat p{color:var(--mute);font-size:.95rem;font-weight:600;margin:0 0 12px;max-width:52ch}
 .cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media(min-width:760px){.cgrid{grid-template-columns:repeat(3,1fr);gap:14px}}
-.cgrid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--ink);aspect-ratio:4/5;min-height:100%;max-width:100%}
+.cgrid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--ink);aspect-ratio:4/5;min-height:0;max-width:100%;align-self:start}
 .cgrid img{width:100%;height:100%;object-fit:cover;display:block}
 .cgrid figcaption{position:absolute;inset-inline:0;bottom:0;padding:10px 12px;color:#fff;font-size:.8rem;font-weight:700;line-height:1.25;background:linear-gradient(transparent,rgba(10,12,36,.92))}
 @media(max-width:759px){.cgrid.odd figure:last-child:not(.v){grid-column:1/-1;aspect-ratio:16/10}}
@@ -174,6 +174,13 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid figure.cb.wide img{aspect-ratio:16/10}
 @media(min-width:760px){.cgrid figure.cb.wide img{aspect-ratio:16/9}}
 .cgrid figure.cb figcaption{position:static;inset:auto;background:none;color:var(--text);padding:8px 2px 0;font-size:.78rem;font-weight:700;line-height:1.25}
+.cgrid figure.cb.v{aspect-ratio:auto;min-height:0;overflow:visible;background:transparent;align-self:start}
+.cgrid figure.cb.v video{width:100%;height:auto;border-radius:14px;display:block}
+.cgrid figure.cb.v.v916 video{aspect-ratio:9/16}
+.cgrid figure.cb.v.v169 video{aspect-ratio:16/9}
+.cgrid figure.cb.v.v11 video{aspect-ratio:1/1}
+.cgrid figure.cb figcaption{min-height:2.6em}
+@media(max-width:759px){.cgrid figure.cb figcaption{font-size:.7rem;line-height:1.3;min-height:2.6em}}
 .cgrid.odd figure.cb:last-child:not(.v){aspect-ratio:auto;min-height:0}
 #cats{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;transition:height .28s ease}
 #cats::-webkit-scrollbar{display:none}
@@ -513,18 +520,18 @@ document.getElementById("share").onclick=function(){var t=D[lang],b=this;try{if(
 if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(function(d){dl=d;applyCV(D[lang])}).catch(function(){})}
 
 /*CATS-START*/var CATS=[
- {id:"fashion",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns, lookbooks and e-commerce shots for clothing brands.",ar:"حملات وكتالوجات وصور تجارة إلكترونية لبراندات الملابس."},items:[
+ {id:"fashion",cap:"below",h:{en:"Fashion & apparel",ar:"أزياء وملابس"},p:{en:"Campaigns, lookbooks and e-commerce shots for clothing brands.",ar:"حملات وكتالوجات وصور تجارة إلكترونية لبراندات الملابس."},items:[
    {f:"media/work-30.webp",w:480,h:640,c:{en:"Menswear editorial.",ar:"إديتوريال أزياء رجالية."}},
    {f:"media/work-02.webp",w:480,h:640,c:{en:"Studio portrait for a menswear lookbook.",ar:"بورتريه استوديو لكتالوج ملابس رجالي."}},
    {v:"media/reel-01.mp4?v=6",p:"media/reel-01.webp?v=6",r:"16:9",c:{en:"Club Privé shirt film, shot on the Nile.",ar:"فيلم قميص Club Privé، مصور على النيل."}}
   ]},
- {id:"auto",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot to show the detail.",ar:"قطع غيار وإكسسوارات، مصورة لإظهار التفاصيل."},items:[
+ {id:"auto",cap:"below",h:{en:"Auto parts",ar:"قطع غيار سيارات"},p:{en:"Parts and accessories, shot to show the detail.",ar:"قطع غيار وإكسسوارات، مصورة لإظهار التفاصيل."},items:[
    {f:"media/work-03.webp",w:512,h:640,c:{en:"Chery Tiggo 3 air filter ad for an auto parts store.",ar:"إعلان فلتر هواء شيري تيجو 3 لمتجر قطع غيار سيارات."}},
    {f:"media/work-41.webp",w:515,h:640,c:{en:"Fog light shot for an auto parts store.",ar:"فوج لايت لمتجر قطع غيار سيارات."}},
    {f:"media/work-05.webp",w:480,h:640,c:{en:"Spark plug set shot for an auto parts store.",ar:"طقم بوجيهات لمتجر قطع غيار سيارات."}},
    {v:"media/reel-02.mp4",p:"media/reel-02.webp",r:"9:16",c:{en:"Inside an auto parts store: stock, shelves and service.",ar:"داخل متجر قطع غيار: مخزون وأرفف وخدمة."}}
   ]},
- {id:"product",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Clean product images built for a store page.",ar:"صور منتجات نظيفة جاهزة لصفحة متجر."},items:[
+ {id:"product",cap:"below",h:{en:"Product & e-commerce",ar:"منتجات وتجارة إلكترونية"},p:{en:"Clean product images built for a store page.",ar:"صور منتجات نظيفة جاهزة لصفحة متجر."},items:[
    {f:"media/work-06.webp",w:480,h:640,c:{en:"Audemars Piguet x Swatch macro for a product drop.",ar:"ماكرو Audemars Piguet x Swatch لطرح منتج."}},
    {f:"media/work-07.webp",w:522,h:640,c:{en:"Pinstriped shirt flat lay for an e-commerce drop.",ar:"قميص مقلم مسطح لطرح تجارة إلكترونية."}}
   ]},
@@ -535,15 +542,15 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
    {f:"media/work-09.webp",w:640,h:424,c:{en:"Carolina Herrera Good Girl still life.",ar:"تصوير ساكن لعطر Carolina Herrera Good Girl."}},
    {f:"media/work-29.webp",w:1030,h:644,c:{en:"Cosmetics campaign shoot.",ar:"تصوير حملة مستحضرات تجميل."}}
   ]},
- {id:"stores",h:{en:"Stores & spaces",ar:"متاجر ومساحات"},p:{en:"Storefronts, retail interiors and property, shot as short films.",ar:"واجهات ومتاجر ومساحات سكنية، مصورة كأفلام قصيرة."},items:[
+ {id:"stores",cap:"below",h:{en:"Stores & spaces",ar:"متاجر ومساحات"},p:{en:"Storefronts, retail interiors and property, shot as short films.",ar:"واجهات ومتاجر ومساحات سكنية، مصورة كأفلام قصيرة."},items:[
    {v:"media/reel-03.mp4",p:"media/reel-03.webp",r:"9:16",c:{en:"44 Store: retail interior and stock.",ar:"متجر 44: تصميم داخلي ومخزون."}},
    {v:"media/reel-05.mp4",p:"media/reel-05.webp",r:"9:16",c:{en:"Memo: storefront and interior.",ar:"Memo: واجهة المتجر ومن الداخل."}},
    {v:"media/reel-06.mp4",p:"media/reel-06.webp",r:"9:16",c:{en:"Residential development: exterior, entrance and interiors.",ar:"مشروع سكني: الواجهة والمدخل والوحدات."}}
   ]},
- {id:"furniture",h:{en:"Furniture & interiors",ar:"أثاث وديكور"},p:{en:"Showroom interiors, filmed.",ar:"معارض الأثاث من الداخل، فيلم."},items:[
+ {id:"furniture",cap:"below",h:{en:"Furniture & interiors",ar:"أثاث وديكور"},p:{en:"Showroom interiors, filmed.",ar:"معارض الأثاث من الداخل، فيلم."},items:[
    {v:"media/reel-09.mp4",p:"media/reel-09.webp",r:"9:16",c:{en:"Furniture showroom film for Divano.",ar:"فيلم معرض أثاث لـ Divano."}}
   ]},
- {id:"apartments",h:{en:"Apartments & villas",ar:"شقق وفيلات"},p:{en:"Listing photos, interiors and furnishing.",ar:"صور إعلانات وتصميم داخلي وتأثيث."},items:[
+ {id:"apartments",cap:"below",h:{en:"Apartments & villas",ar:"شقق وفيلات"},p:{en:"Listing photos, interiors and furnishing.",ar:"صور إعلانات وتصميم داخلي وتأثيث."},items:[
    {f:"media/work-32.webp",w:515,h:640,c:{en:"Villa interior.",ar:"تصميم داخلي لفيلا."}},
    {f:"media/work-33.webp",w:515,h:640,c:{en:"Villa lounge and dining.",ar:"صالة وسفرة فيلا."}},
    {f:"media/work-34.webp",w:515,h:640,c:{en:"Airbnb bedroom, styled.",ar:"غرفة نوم Airbnb مجهزة."}},
@@ -552,7 +559,7 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
    {f:"media/work-37.webp",w:515,h:640,c:{en:"Airbnb bathroom.",ar:"حمام Airbnb."}},
    {f:"media/work-38.webp",w:515,h:640,c:{en:"Apartment kitchen.",ar:"مطبخ شقة."}}
   ]},
- {id:"food",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus and plating.",ar:"مطابخ ومنيو وتقديم."},items:[
+ {id:"food",cap:"below",h:{en:"Food & restaurants",ar:"أكل ومطاعم"},p:{en:"Kitchens, menus and plating.",ar:"مطابخ ومنيو وتقديم."},items:[
    {f:"media/work-10.webp",w:515,h:640,c:{en:"Karakeesh Bakery: branded cookie range for a bakery client.",ar:"كريكيش بيكري: تشكيلة كوكيز لعميل مخبوزات."}},
    {f:"media/work-28.webp",w:515,h:640,c:{en:"Food photography for Odin – The Pool House.",ar:"تصوير طعام لـ Odin – The Pool House."}},
    {f:"media/work-31.webp",w:791,h:989,c:{en:"Gulfood 2019 for Capital One, Dubai.",ar:"Gulfood 2019 لـ Capital One، دبي."}},
@@ -600,7 +607,7 @@ function buildWork(t){
     var figs=c.items.map(function(it){
       if(it.v){
         var cls=it.r==="16:9"?"v169":(it.r==="1:1"?"v11":"v916");
-        return '<figure class="v '+cls+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
+        return '<figure class="v '+cls+(c.cap==="below"?" cb":"")+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' muted loop playsinline preload="none"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
       }
       var cls=((it.w>it.h?'wide ':'')+(c.cap==="below"?"cb":"")).trim();
       var wide=cls?' class="'+cls+'"':'';
