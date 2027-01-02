@@ -180,6 +180,8 @@ html[lang=ar] .cat h3{font-family:'Cairo',sans-serif;font-weight:800;text-transf
 .cgrid figure.cb.v.v169 video{aspect-ratio:16/9}
 .cgrid figure.cb.v.v11 video{aspect-ratio:1/1}
 .cgrid figure.cb.v video{background:#000}
+#cat-furniture .cgrid figure.v{width:100%;justify-self:stretch}
+#cat-furniture .cgrid figure.solo{grid-column:1/-1;width:100%;justify-self:stretch}
 .cgrid figure.cb figcaption{min-height:2.6em}
 @media(max-width:759px){.cgrid figure.cb figcaption{font-size:.7rem;line-height:1.3;min-height:2.6em}}
 .cgrid.odd figure.cb:last-child:not(.v){aspect-ratio:auto;min-height:0}
@@ -549,7 +551,8 @@ if(typeof claude!=="undefined"&&claude.use&&CV){claude.use("downloads").then(fun
   ]},
  {id:"furniture",cap:"below",h:{en:"Furniture & interiors",ar:"أثاث وديكور"},p:{en:"Showroom interiors, filmed.",ar:"معارض الأثاث من الداخل، فيلم."},items:[
    {v:"media/reel-09.mp4",p:"media/reel-09.webp",r:"9:16",c:{en:"Furniture showroom film for Divano.",ar:"فيلم معرض أثاث لـ Divano."}},
-   {v:"media/apartment-tour-540.mp4",p:"media/apartment-tour-540.webp",r:"9:16",w:540,h:960,c:{en:"Furnished apartment walkthrough: living room, bedroom and kitchen.",ar:"جولة داخل شقة مفروشة: الصالة وغرفة النوم والمطبخ."}}
+   {v:"media/apartment-tour-540.mp4",p:"media/apartment-tour-540.webp",r:"9:16",w:540,h:960,c:{en:"Furnished apartment walkthrough: living room, bedroom and kitchen.",ar:"جولة داخل شقة مفروشة: الصالة وغرفة النوم والمطبخ."}},
+   {v:"media/divano-detail-540.mp4",p:"media/divano-detail-540.webp",r:"9:16",w:540,h:960,c:{en:"Divano showroom: seating and table detail.",ar:"معرض Divano: تفاصيل الأرائك والطاولات."}}
   ]},
  {id:"apartments",cap:"below",h:{en:"Apartments & villas",ar:"شقق وفيلات"},p:{en:"Listing photos, interiors and furnishing.",ar:"صور إعلانات وتصميم داخلي وتأثيث."},items:[
    {f:"media/work-32.webp",w:515,h:640,c:{en:"Villa interior.",ar:"تصميم داخلي لفيلا."}},
