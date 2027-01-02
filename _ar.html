@@ -611,7 +611,7 @@ function buildWork(t){
     var figs=c.items.map(function(it){
       if(it.v){
         var cls=it.r==="16:9"?"v169":(it.r==="1:1"?"v11":"v916");
-        return '<figure class="v '+cls+(c.cap==="below"?" cb":"")+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' width="'+(it.w||(it.r==="16:9"?1280:720))+'" height="'+(it.h||(it.r==="16:9"?720:1280))+'"'" muted loop playsinline webkit-playsinline autoplay preload="metadata"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
+        return '<figure class="v '+cls+(c.cap==="below"?" cb":"")+'"><video src="'+it.v+'"'+(it.p?' poster="'+it.p+'"':'')+' width="'+(it.w||(it.r==="16:9"?1280:720))+'" height="'+(it.h||(it.r==="16:9"?720:1280))+'" muted loop playsinline webkit-playsinline autoplay preload="metadata"></video><span class="play"></span><figcaption>'+it.c[lang]+'</figcaption></figure>';
       }
       var cls=((it.w>it.h?'wide ':'')+(c.cap==="below"?"cb":"")).trim();
       var wide=cls?' class="'+cls+'"':'';
